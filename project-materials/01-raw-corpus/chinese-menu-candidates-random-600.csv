@@ -1,0 +1,601 @@
+﻿id,source_text,target_text,source,source_url,retrieved_at,cuisine,category,human_checked
+MENU-0002,白灵菇扣鸭掌,Mushrooms with Duck Feet,"Menu Translation Automation data.txt, original line 3",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0003,拌豆腐丝,Shredded Tofu with Sauce,"Menu Translation Automation data.txt, original line 5",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0006,冰梅凉瓜,Bitter Melon in Plum Sauce,"Menu Translation Automation data.txt, original line 11",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0008,朝鲜辣白菜,Korean Cabbage in Chili Sauce,"Menu Translation Automation data.txt, original line 15",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0012,刺身凉瓜,Bitter Melon with Wasabi,"Menu Translation Automation data.txt, original line 22",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0016,干拌顺风,Pig Ear in Chili Sauce,"Menu Translation Automation data.txt, original line 30",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0017,怪味牛腱,Spiced Beef Shank,"Menu Translation Automation data.txt, original line 32",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0019,姜汁皮蛋,Preserved Eggs in Ginger Sauce,"Menu Translation Automation data.txt, original line 36",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0020,酱香猪蹄,Pig Feet Seasoned with Soy Sauce,"Menu Translation Automation data.txt, original line 38",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0025,老醋泡花生,Peanuts Pickled in Aged Vinegar,"Menu Translation Automation data.txt, original line 48",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0026,凉拌金针菇,Golden Mushrooms and Mixed Vegetables,"Menu Translation Automation data.txt, original line 50",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0028,卤水大肠,Marinated Pork Intestines,"Menu Translation Automation data.txt, original line 54",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0029,卤水豆腐,Marinated Tofu,"Menu Translation Automation data.txt, original line 56",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0036,卤水牛腱,Marinated Beef Shank,"Menu Translation Automation data.txt, original line 68",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0038,卤水拼盘,Marinated Meat Combination,"Menu Translation Automation data.txt, original line 72",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0043,蜜汁叉烧,Honey-Stewed BBQ Pork,"Menu Translation Automation data.txt, original line 81",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0046,泡椒凤爪,Chicken Feet with Pickled Peppers,"Menu Translation Automation data.txt, original line 86",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0048,乳猪拼盘,Roast Suckling Pig,"Menu Translation Automation data.txt, original line 90",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0050,爽口西芹,Crispy Celery,"Menu Translation Automation data.txt, original line 94",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0062,盐焗鸡,Baked Chicken in Salt,"Menu Translation Automation data.txt, original line 117",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0066,米醋海蜇,Jellyfish in Vinegar,"Menu Translation Automation data.txt, original line 125",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0069,蛋衣河鳗,Egg Rolls Stuffed with Eel,"Menu Translation Automation data.txt, original line 131",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0073,明虾荔枝沙拉,Shrimps and Litchi Salad,"Menu Translation Automation data.txt, original line 139",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0077,香葱酥鱼,Crispy Crucian Carp in Scallion Oil,"Menu Translation Automation data.txt, original line 146",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0079,黄花素鸡,Vegetarian Chicken with Day Lily,"Menu Translation Automation data.txt, original line 150",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0094,酱板鸭,Spicy Salted Duck,"Menu Translation Automation data.txt, original line 178",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0096,酸辣瓜条,Cucumber with Hot and Sour Sauce,"Menu Translation Automation data.txt, original line 182",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0097,五香大排,Spicy Pork Ribs,"Menu Translation Automation data.txt, original line 184",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0099,酸辣蕨根粉,Hot and Sour Fern Root Noodles,"Menu Translation Automation data.txt, original line 187",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0103,老醋黑木耳,Black Fungus in Vinegar,"Menu Translation Automation data.txt, original line 195",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0104,清香苦菊,Chrysanthemum with Sauce,"Menu Translation Automation data.txt, original line 197",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0110,拌爽口海苔,Sea Moss with Sauce,"Menu Translation Automation data.txt, original line 209",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0112,蛋黄凉瓜,Bitter Melon with Egg Yolk,"Menu Translation Automation data.txt, original line 212",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0113,龙眼风味肠,Sausage Stuffed with Salty Egg,"Menu Translation Automation data.txt, original line 214",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0115,腊八蒜茼蒿,Crown Daisy with Sweet Garlic,"Menu Translation Automation data.txt, original line 218",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0117,酥鲫鱼,Crispy Crucian Carp,"Menu Translation Automation data.txt, original line 222",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0121,卤水鸭膀,Marinated Duck Wings,"Menu Translation Automation data.txt, original line 230",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0122,香糟鸭卷,Duck Rolls Marinated in Rice Wine,"Menu Translation Automation data.txt, original line 232",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0128,香椿豆腐,Tofu with Chinese Toon,"Menu Translation Automation data.txt, original line 244",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0129,拌香椿苗,Chinese Toon with Sauce,"Menu Translation Automation data.txt, original line 246",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0147,大拉皮,Tossed Mung Clear Noodles in Sauce,"Menu Translation Automation data.txt, original line 279",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0150,酱猪肘,Pork Hock Seasoned with Soy Sauce,"Menu Translation Automation data.txt, original line 285",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0154,泡椒鸭丝,Shredded Duck with Pickled Peppers,"Menu Translation Automation data.txt, original line 293",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0165,潮式椒酱肉,Fried Pork with Chili Soy Sauce，Chaozhou Style,"Menu Translation Automation data.txt, original line 314",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0167,豉油皇咸肉,Steamed Preserved Pork in Black Sauce,"Menu Translation Automation data.txt, original line 318",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0171,冬菜扣肉,Braised Pork with Preserved Vegetables,"Menu Translation Automation data.txt, original line 326",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0177,怪味猪手,Braised Spicy Pig Feet,"Menu Translation Automation data.txt, original line 338",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0179,红烧狮子头,Stewed Pork Ball in Brown Sauce,"Menu Translation Automation data.txt, original line 342",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0185,酱猪手,Braised Pig Feet in Brown Sauce,"Menu Translation Automation data.txt, original line 354",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0186,椒盐肉排,Spare Ribs with Spicy Salt,"Menu Translation Automation data.txt, original line 356",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0192,腊八豆炒腊肉,Sautéed Preserved Pork with Fermented Soy Beans,"Menu Translation Automation data.txt, original line 368",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0200,木须肉,"Sautéed Sliced Pork, Eggs and Black Fungus","Menu Translation Automation data.txt, original line 384",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0202,砂锅海带炖排骨,Stewed Spare Ribs with Kelp en Casserole,"Menu Translation Automation data.txt, original line 388",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0211,碳烧排骨,BBQ Spare Ribs,"Menu Translation Automation data.txt, original line 406",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0217,咸鱼蒸肉饼,Steamed Pork and Salted Fish Cutlet,"Menu Translation Automation data.txt, original line 417",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0218,香蜜橙花骨,Sautéed Spare Ribs in Orange Sauce,"Menu Translation Automation data.txt, original line 419",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0226,火爆腰花,Sautéed Pig's Kidney,"Menu Translation Automation data.txt, original line 435",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0233,芥兰肉,Sautéed Pork with Chinese Broccoli,"Menu Translation Automation data.txt, original line 449",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0234,子姜肉,Sautéed Shredded Pork with Ginger Shoots,"Menu Translation Automation data.txt, original line 451",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0235,辣子肉,Sautéed Pork in Hot Pepper Sauce,"Menu Translation Automation data.txt, original line 453",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0247,红扒肘子,Braised Pork Hock in Brown Sauce,"Menu Translation Automation data.txt, original line 476",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0254,软炸里脊,Soft-Fried Pork Filet,"Menu Translation Automation data.txt, original line 490",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0255,尖椒里脊丝,Fried Shredded Pork Filet with Hot Pepper,"Menu Translation Automation data.txt, original line 492",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0266,米粉排骨,Steamed Spare Ribs with Rice Flour,"Menu Translation Automation data.txt, original line 514",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0268,东坡肘子,Braised Dongpo Pork Hock with Brown Sauce,"Menu Translation Automation data.txt, original line 518",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0290,酒醉排骨,Spare Ribs in Wine Sauce,"Menu Translation Automation data.txt, original line 562",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0302,芸豆焖猪尾,Braised Pigtails with French Beans,"Menu Translation Automation data.txt, original line 586",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0310,菜胆蚝油牛肉,Sautéed Sliced Beef and Vegetables in Oyster Sauce,"Menu Translation Automation data.txt, original line 601",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0314,葱爆肥牛,Sautéed Beef with Scallion,"Menu Translation Automation data.txt, original line 609",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0321,杭椒牛柳,Sautéed Beef Filet with Hot Green Pepper,"Menu Translation Automation data.txt, original line 623",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0322,蚝皇滑牛肉,Sautéed Sliced Beef in Oyster Sauce,"Menu Translation Automation data.txt, original line 625",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0324,黑椒牛柳,Sautéed Beef Filet with Black Pepper,"Menu Translation Automation data.txt, original line 629",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0333,牛腩煲,Braised Beef Brisket en Casserole,"Menu Translation Automation data.txt, original line 647",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0349,香芋烩牛肉,Braised Beef with Taro,"Menu Translation Automation data.txt, original line 679",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0353,腰果牛肉粒,Sautéed Diced Beef with Cashew Nuts,"Menu Translation Automation data.txt, original line 687",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0357,孜然辣汁焖牛腩,Braised Beef Brisket with Cumin,"Menu Translation Automation data.txt, original line 695",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0360,豉油牛肉,Steamed Beef in Black Bean Sauce,"Menu Translation Automation data.txt, original line 701",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0365,青椒牛肉,Sautéed Beef with Pepper and Onions,"Menu Translation Automation data.txt, original line 711",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0370,芝麻牛肉,Sautéed Beef with Sesame,"Menu Translation Automation data.txt, original line 721",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0384,菜远炒牛肉,Sautéed Beef with Greens,"Menu Translation Automation data.txt, original line 748",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0387,柠檬牛肉,Sautéed Beef with Lemon,"Menu Translation Automation data.txt, original line 754",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0391,辣白菜炒牛肉,Sautéed Beef with Cabbage in Chili Sauce,"Menu Translation Automation data.txt, original line 762",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0404,扒鸡腿,Grilled Chicken Legs,"Menu Translation Automation data.txt, original line 787",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0408,川味红汤鸡,"Chicken in Hot Spicy Sauce, Sichuan Style","Menu Translation Automation data.txt, original line 795",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0409,脆皮鸡,Crispy Chicken,"Menu Translation Automation data.txt, original line 797",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0416,干葱豆豉鸡煲,Stewed Chicken in Scallion and Black Bean Sauce,"Menu Translation Automation data.txt, original line 810",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0420,枸杞浓汁烩凤筋,Stewed Chicken Tendon with Chinese Wolfberry,"Menu Translation Automation data.txt, original line 818",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0421,花旗参炖竹丝鸡,Braised Chicken with Ginseng,"Menu Translation Automation data.txt, original line 820",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0428,客家盐焗鸡,"Salt Baked Chicken, Hakka Style","Menu Translation Automation data.txt, original line 833",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0436,鲜蘑包公鸡,Braised Chicken with Fresh Mushrooms,"Menu Translation Automation data.txt, original line 849",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0448,香扒春鸡,Grilled Spring Chicken,"Menu Translation Automation data.txt, original line 873",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0464,湖南鸡,Chicken，Hunan Style,"Menu Translation Automation data.txt, original line 905",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0472,芫爆鹌鹑脯,Sautéed Quail Breast with Coriander,"Menu Translation Automation data.txt, original line 920",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0473,枣生栗子鸡,"Stewed Chicken with Jujubes, Peanuts and Chestnuts","Menu Translation Automation data.txt, original line 922",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0474,西兰花鸡片,Stir-Fried Chicken Slices with Broccoli,"Menu Translation Automation data.txt, original line 924",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0475,白灵菇鸡片,Stir-Fried Chicken Slices with Mushrooms,"Menu Translation Automation data.txt, original line 926",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0486,子罗炒鸡片,Sautéed Sliced Chicken with Ginger and Pineapple,"Menu Translation Automation data.txt, original line 948",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0488,糖醋鸡块,Braised Chicken in Sweet and Sour Sauce,"Menu Translation Automation data.txt, original line 952",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0491,糊辣仔鸡,Pepper Chicken,"Menu Translation Automation data.txt, original line 958",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0504,茶香鸡,Red-Cooked Chicken with Tea Falvor,"Menu Translation Automation data.txt, original line 981",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0507,叫化鸡,Beggars Chicken （Baked Chicken）,"Menu Translation Automation data.txt, original line 987",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0520,清蒸全鸭,Steamed Whole Duck,"Menu Translation Automation data.txt, original line 1013",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0523,全聚德烤鸭,Quanjude Roast Duck,"Menu Translation Automation data.txt, original line 1019",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0524,面鱼儿烧鸭,Roast Duck with Fish-Like Dough,"Menu Translation Automation data.txt, original line 1021",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0531,青椒鸭肠,Stir-Fried Duck Intestines with Green Pepper,"Menu Translation Automation data.txt, original line 1035",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0533,四川樟茶鸭（配荷叶饼）,"Smoked Duck, Sichuan Style （with Lotus-Leaf-Like Pancake）","Menu Translation Automation data.txt, original line 1039",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0537,芥末鸭掌,Duck Feet with Mustard,"Menu Translation Automation data.txt, original line 1047",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0539,八珍发菜扒鸭,Braised Chicken with Assorted Meat and Thread Moss,"Menu Translation Automation data.txt, original line 1051",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0540,赛海蜇拌火鸭丝,Shredded Roast Duck with White Fungus,"Menu Translation Automation data.txt, original line 1053",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0541,蜜汁烟熏鸭肉卷,Smoked Duck Rolls with Honey Sauce,"Menu Translation Automation data.txt, original line 1055",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0543,香酱爆鸭丝,Sautéed Shredded Duck in Soy Sauce,"Menu Translation Automation data.txt, original line 1059",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0553,酱爆鸭片,Sautéed Sliced Duck in Soy Sauce,"Menu Translation Automation data.txt, original line 1079",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0556,蜜汁鸭胸,Pan-Fried Duck Breast with Honey Sauce,"Menu Translation Automation data.txt, original line 1085",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0562,黄豆煮水鸭,Stewed Duck with Soya Beans,"Menu Translation Automation data.txt, original line 1097",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0566,香酥脱骨鸭,Crispy Boneless Duck,"Menu Translation Automation data.txt, original line 1105",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0568,酥皮鸭丝盅,Crispy Shredded Duck,"Menu Translation Automation data.txt, original line 1109",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0570,辽参扣鹅掌,Braised Goose Feet with Sea Cucumber,"Menu Translation Automation data.txt, original line 1113",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0572,松茸扒鹅肝,Grilled Goose Liver with Matsutake,"Menu Translation Automation data.txt, original line 1117",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0578,冬草花炖鹧鸪,Stewed Quail with Aweto,"Menu Translation Automation data.txt, original line 1128",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0579,豆豉鹌鹑脯,Braised Quail Breast with Black Bean Sauce,"Menu Translation Automation data.txt, original line 1130",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0591,时菜炒鸽脯,Sautéed Sliced Pigeon Breast with Vegetables,"Menu Translation Automation data.txt, original line 1152",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0596,煮鸡蛋,Boiled Egg,"Menu Translation Automation data.txt, original line 1161",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0603,韭菜炒鸡蛋,Scrambled Egg with Leek,"Menu Translation Automation data.txt, original line 1172",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0605,蛤蜊蒸蛋,Steamed Egg with Clams,"Menu Translation Automation data.txt, original line 1176",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0606,鸡肝炒蛋,Scrambled Egg with Chicken Liver,"Menu Translation Automation data.txt, original line 1178",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0609,燕窝鸽蛋,Bird's Nest with Pigeon Egg,"Menu Translation Automation data.txt, original line 1184",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0644,温拌腰片,Spicy Pig Kidney,"Menu Translation Automation data.txt, original line 1252",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0651,红烧家兔,Braised Rabbit,"Menu Translation Automation data.txt, original line 1266",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0652,红烧鹿肉,Braised Venison in Brown Sauce,"Menu Translation Automation data.txt, original line 1267",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0654,麻辣鹿筋,Braised Spicy Deer Tendon,"Menu Translation Automation data.txt, original line 1270",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0666,双仙采灵芝,Sautéed Mushrooms with Broccoli,"Menu Translation Automation data.txt, original line 1294",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0669,酸辣炒姬菇,Sautéed Fungus with Hot and Sour Flavor,"Menu Translation Automation data.txt, original line 1300",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0676,鲍汁花菇,Braised Mushrooms in Abalone Sauce,"Menu Translation Automation data.txt, original line 1314",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0684,鲍鱼烧牛头,Braised Abalone with Ox Head,"Menu Translation Automation data.txt, original line 1330",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0686,碧绿香肘扣鲍片,Braised Sliced Abalone with Pork and Vegetables,"Menu Translation Automation data.txt, original line 1334",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0693,红烧南非鲍,Braised South African Abalone,"Menu Translation Automation data.txt, original line 1348",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0694,金元鲍红烧肉,Braised Pork with Abalone,"Menu Translation Automation data.txt, original line 1350",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0703,鲍汁花菇烧鹅掌,Braised Goose Feet and Mushrooms in Abalone Sauce,"Menu Translation Automation data.txt, original line 1368",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0712,鲍汁牛肝菌,Braised Boletus in Abalone Sauce,"Menu Translation Automation data.txt, original line 1386",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0714,北极贝刺身,Scallops Sashimi,"Menu Translation Automation data.txt, original line 1390",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0715,碧绿干烧澳带,Dry-Braised Scallops with Vegetables,"Menu Translation Automation data.txt, original line 1392",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0719,果汁银元带子,Fried Scallops in Fresh Fruit Juice,"Menu Translation Automation data.txt, original line 1400",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0724,"扇贝（蒜茸蒸,XO炒,豉汁蒸）",Scallop in Shell （Steamed with Garlic/Sautéed with XO Sauce /Steamed with Black Bean Sauce）,"Menu Translation Automation data.txt, original line 1410",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0732,芝麻炸多春鱼,Deep-Fried Shisamo with Sesame,"Menu Translation Automation data.txt, original line 1425",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0735,"桂鱼（清蒸,油浸,松子炸）",Mandarin Fish （Steamed/Fried / Deep-Fried with Pine Nuts）,"Menu Translation Automation data.txt, original line 1431",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0739,百花酿辽参,Steamed Sea Cucumber Stuffed with Minced Shrimp,"Menu Translation Automation data.txt, original line 1439",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0740,葱爆海参条,Sautéed Sea Cucumber with Scallion,"Menu Translation Automation data.txt, original line 1441",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0744,蚝汁辽参扣鸭掌,Braised Sea Cucumber with Duck Feet in Oyster Sauce,"Menu Translation Automation data.txt, original line 1449",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0746,京葱扣辽参,Braised Sea Cucumber with Scallion,"Menu Translation Automation data.txt, original line 1453",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0751,虾仔烧海参,Braised Sea Cucumber with Shrimp Roe,"Menu Translation Automation data.txt, original line 1463",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0752,XO酱莲藕炒海螺片,Sautéed Sliced Sea Whelks and Lotus Root in XO Sauce,"Menu Translation Automation data.txt, original line 1465",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0755,响螺烧梅花参,Braised Sea Whelks and Sea Cucumber,"Menu Translation Automation data.txt, original line 1471",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0756,海鲜脆皮豆腐,Fried Tofu with Seafood,"Menu Translation Automation data.txt, original line 1473",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0764,葱焅河鲫鱼,Braised Crucian Carp with Scallion,"Menu Translation Automation data.txt, original line 1489",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0766,白汁拆烩鲢鱼头,Stewed Silver Carp Head,"Menu Translation Automation data.txt, original line 1493",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0768,莼菜鲈鱼烩,Stewed Perch with Water Shield Leaves,"Menu Translation Automation data.txt, original line 1497",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0773,烧烤鲈鱼片,Char-Grilled Perch Filet,"Menu Translation Automation data.txt, original line 1507",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0775,豉椒鳗鱼丝,Sautéed Shredded Eel with Peppers in Black Bean Sauce,"Menu Translation Automation data.txt, original line 1511",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0776,烧汁鳗鱼条,Sautéed Eel in Spicy Sauce,"Menu Translation Automation data.txt, original line 1513",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0789,羔蟹（花雕酒蒸，姜葱炒，椒盐）,Green Crab（Steamed inYellow Wine/Fried with Ginger and Scallion/Fried with Spicy Salt）,"Menu Translation Automation data.txt, original line 1537",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0793,红烧甲鱼,Braised Turtle in Brown Sauce,"Menu Translation Automation data.txt, original line 1545",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0794,淮山圆肉炖甲鱼,Braised Turtle with Yam and Longan,"Menu Translation Automation data.txt, original line 1547",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0796,甲鱼烧肉,Braised Turtle with Diced Pork,"Menu Translation Automation data.txt, original line 1551",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0799,清炖甲鱼汤,Stewed Turtle in Broth,"Menu Translation Automation data.txt, original line 1557",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0811,家乡鳝鱼,Sautéed Eel with Hot and Green Pepper,"Menu Translation Automation data.txt, original line 1580",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0814,砂锅豉香鳝,Braised Eel in Black Bean Sauce en Casserole,"Menu Translation Automation data.txt, original line 1586",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0820,红烧长江鲥鱼,Braised Hilsa Herring,"Menu Translation Automation data.txt, original line 1598",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0824,豉椒焗龙虾,Fried Lobster with Peppers and Black Bean Sauce,"Menu Translation Automation data.txt, original line 1606",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0826,翡翠虾仁,Sautéed Shrimps with Broccoli,"Menu Translation Automation data.txt, original line 1610",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0836,姜葱炒龙虾,Sautéed Lobster with Ginger and Scallion,"Menu Translation Automation data.txt, original line 1630",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0839,芥末虾球,Deep-Fried Prawn Topped with Mustard,"Menu Translation Automation data.txt, original line 1636",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0846,清炒水晶河虾仁,Sautéed Shelled River Shrimps,"Menu Translation Automation data.txt, original line 1650",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0851,泰式辣椒炒虾仁,"Sautéed Shrimps with Chili, Thai Style","Menu Translation Automation data.txt, original line 1660",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0853,鲜果沙律虾,Prawn Salad with Fresh Fruits,"Menu Translation Automation data.txt, original line 1664",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0861,羊肚菌爆虾球,Sautéed Shrimp Balls with Mushrooms,"Menu Translation Automation data.txt, original line 1680",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0862,银杏百合炒虾球,Sautéed Shrimp Balls with Lily Bulbs and Ginkgo,"Menu Translation Automation data.txt, original line 1682",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0870,蚝黄煎银鳕鱼,Pan-Fried Codfish in Oyster Sauce,"Menu Translation Automation data.txt, original line 1697",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0872,泰汁煎银鳕鱼,Pan-Fried Codfish in Thai Sauce,"Menu Translation Automation data.txt, original line 1701",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0884,菜心扒鱼圆,Braised Fish Balls with Shanghai Greens,"Menu Translation Automation data.txt, original line 1724",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0885,剁椒鱼头,Steamed Fish Head with Diced Hot Red Peppers,"Menu Translation Automation data.txt, original line 1726",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0890,生焗鱼头,Baked Fish Head en Casserole,"Menu Translation Automation data.txt, original line 1736",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0893,虾枣鱼丸豆腐煲,Stewed Seafood and Tofu en Casserole,"Menu Translation Automation data.txt, original line 1742",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0894,香煎咸鱼,Pan-Fried Salted Fish,"Menu Translation Automation data.txt, original line 1744",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0898,野生菌烩乌鱼片,Braised Cuttle Fish with Mushrooms,"Menu Translation Automation data.txt, original line 1752",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0902,川式红烧鱼翅,"Braised Shark's Fin, Sichuan","Menu Translation Automation data.txt, original line 1760",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0907,红烧鸡丝翅,Braised Shark's Fin with Shredded Chicken,"Menu Translation Automation data.txt, original line 1770",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0911,鸡煲牙捡翅,Shark's Fin with Chicken Soup en Casserole,"Menu Translation Automation data.txt, original line 1778",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0912,金肘菜胆炖散翅,Stewed Vegetebles with Shark's Fin and Pork Hock,"Menu Translation Automation data.txt, original line 1780",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0917,浓汤鱼肚烩散翅,Fish Maw with Shark's Fin Soup,"Menu Translation Automation data.txt, original line 1790",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0919,砂锅肚丝翅,Shredded Fish Maw and Shark's Fin en Casserole,"Menu Translation Automation data.txt, original line 1794",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0920,砂锅菇丝翅,Shredded Mushrooms and Shark's Fin en Casserole,"Menu Translation Automation data.txt, original line 1796",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0924,松茸烩鱼翅,Braised Shark's Fin with Mushrooms,"Menu Translation Automation data.txt, original line 1804",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0928,干贝炖烧翅,Shark's Fin Stewed in Scallop Soup,"Menu Translation Automation data.txt, original line 1812",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0929,红烧散翅,Braised Shark's Fin in Brown Sauce,"Menu Translation Automation data.txt, original line 1814",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0932,山东海参,Shan-Dong Sea Cucumber Soup,"Menu Translation Automation data.txt, original line 1820",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0937,竹笙笋鸡丝翅,Shark's Fin Soup with Shredded Chicken and Bamboo Fungus,"Menu Translation Automation data.txt, original line 1830",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0941,糟蛋烩鱼唇,Stewed Fish Lips and Eggs Preserved in Wine,"Menu Translation Automation data.txt, original line 1837",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0947,青瓜肉松煮鱼肚,Boiled Fish Maw with Minced Pork,"Menu Translation Automation data.txt, original line 1849",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0955,甜酸虾,Sweet and Sour Shrimps,"Menu Translation Automation data.txt, original line 1865",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0962,什烩干贝,Sautéed Scallops with Mixed Vegetable,"Menu Translation Automation data.txt, original line 1878",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0968,豆瓣全鱼,Fried Whole Fish Dressed with Spicy Bean Sauce,"Menu Translation Automation data.txt, original line 1890",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0975,时菜鱿鱼,Stir-Fried Squid with Vegetable,"Menu Translation Automation data.txt, original line 1904",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0976,豉椒鱿鱼,Sautéed Squid with Peppers in Black Bean Sauce,"Menu Translation Automation data.txt, original line 1906",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0980,上海油爆虾,"Stire-Fried Shrimps, Shanghai Style","Menu Translation Automation data.txt, original line 1913",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0987,煎鲳鱼,Pan-Fried Pomfret,"Menu Translation Automation data.txt, original line 1926",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0990,如意鳗卷,Deep-Fried Eel Rolls,"Menu Translation Automation data.txt, original line 1932",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0991,葱烧鱼片,Braised Fish Filets with Scallion,"Menu Translation Automation data.txt, original line 1934",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0992,姜丝鱼片,Braised Fish Filets with Ginger Slices,"Menu Translation Automation data.txt, original line 1936",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0993,殷豉鱼片,Braised Fish Filets in Taiwan Black Bean Sauce,"Menu Translation Automation data.txt, original line 1938",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0994,咖喱焗鲟,Baked Sturgeon in Curry Sauce,"Menu Translation Automation data.txt, original line 1940",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-0997,豆苗虾仁,Sautéed Shelled Shrimps with Pea Sprouts,"Menu Translation Automation data.txt, original line 1946",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1000,葱烧鳗鱼,Braised Eel with Scallion,"Menu Translation Automation data.txt, original line 1952",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1010,韭黄鳝片,Sautéed Eel Slices with Hotbed Chives,"Menu Translation Automation data.txt, original line 1972",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1035,蒜蓉开边蒸生中虾,Steamed Prawns with Chopped Garlic,"Menu Translation Automation data.txt, original line 2019",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1039,咖喱串烧生中虾,Prawns Kebab with Curry,"Menu Translation Automation data.txt, original line 2027",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1048,鳟鱼刺身,Sliced Raw Bulltrout,"Menu Translation Automation data.txt, original line 2045",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1052,香糟焗龙虾,Baked Lobster in Rice Wine Sauce,"Menu Translation Automation data.txt, original line 2053",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1055,生蒸龙虾,Steamed Lobster,"Menu Translation Automation data.txt, original line 2059",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1059,鲍汁海鲜烩饭,Seafood and Rice in Abalone Sauce,"Menu Translation Automation data.txt, original line 2067",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1060,黄焖鱼翅,Braised Shark's Fin in Yellow Wine Sauce,"Menu Translation Automation data.txt, original line 2069",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1063,白扒鱼翅,Braised Shark's Fin in White Sauce,"Menu Translation Automation data.txt, original line 2075",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1064,红扒鱼翅,Braised Shark's Fin in Brown Sauce,"Menu Translation Automation data.txt, original line 2077",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1071,清炒大龙虾,Sautéed Lobster,"Menu Translation Automation data.txt, original line 2091",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1074,干烧虾仁,Dry-Braised Shelled Shrimp,"Menu Translation Automation data.txt, original line 2097",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1075,豆豉大龙虾,Stir-Fried Lobster with Black Bean Sauce,"Menu Translation Automation data.txt, original line 2099",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1077,干烧虾球,Dry-Braised Prawn,"Menu Translation Automation data.txt, original line 2103",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1079,豆豉虾球,Stir-Fried Prawn with Black Bean Sauce,"Menu Translation Automation data.txt, original line 2107",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1087,软炸虾仁,Soft-Fried Shrimps with Egg,"Menu Translation Automation data.txt, original line 2123",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1094,清炒贝仁,Sautéed Scallops,"Menu Translation Automation data.txt, original line 2137",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1096,芫爆鳝鱼片,Sautéed Eel Slices with Coriander,"Menu Translation Automation data.txt, original line 2141",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1100,爆炒鳝鱼丝,Stir-Fried Shreded Eel,"Menu Translation Automation data.txt, original line 2149",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1103,山东家常焖桂鱼,"Braised Mandarin Fish in Brown Sauce, Shandong Style","Menu Translation Automation data.txt, original line 2155",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1107,葱油泼石斑鱼,Steamed Sea Bass with Scallion Oil,"Menu Translation Automation data.txt, original line 2163",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1110,刺参扣鸭掌,Braised Duck Feet with Sea Cucumber,"Menu Translation Automation data.txt, original line 2169",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1116,王府稣鱼,Deep-Fried Fish with Soya Sauce,"Menu Translation Automation data.txt, original line 2181",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1119,XO酱鲜椒煎带子,Fried Scallops with XO Sauce,"Menu Translation Automation data.txt, original line 2187",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1120,清汤竹荪海参,Braised Bamboo Fungus and Sea Cucumbers,"Menu Translation Automation data.txt, original line 2189",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1124,宫保大虾肉,Kung Pao Prawn Meat,"Menu Translation Automation data.txt, original line 2197",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1127,蟹黄金钩翅,Shark's Fin Soup with Crab Roe,"Menu Translation Automation data.txt, original line 2203",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1132,浓汤鱼唇,Fish Lips Soup,"Menu Translation Automation data.txt, original line 2213",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1134,青元烩鲜虾,Braised Prawns with Peas,"Menu Translation Automation data.txt, original line 2215",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1141,碧绿椒麻鱼肚,Braised Fish Maws and Vegetables with Pepper and Chili,"Menu Translation Automation data.txt, original line 2229",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1142,上汤焗龙虾,Lobster Poached in Chicken Consommé,"Menu Translation Automation data.txt, original line 2231",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1143,蒜蓉蒸龙虾,Steamed Lobster with Chopped Garlic,"Menu Translation Automation data.txt, original line 2233",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1145,咖喱蟹煲,Curry Crabs en Casserole,"Menu Translation Automation data.txt, original line 2237",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1148,油泡虾球,Crystal Prawn,"Menu Translation Automation data.txt, original line 2242",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1149,柠檬虾球,Sautéed Prawn with Lemon,"Menu Translation Automation data.txt, original line 2243",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1156,双菇鲜带子,Sautéed Fresh Scallop with Mushrooms,"Menu Translation Automation data.txt, original line 2257",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1158,葱姜生蚝,Sautéed Oyster with Ginger and Scallion,"Menu Translation Automation data.txt, original line 2261",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1159,豉汁炒青口,Sautéed Mussel with Black Bean Sauce,"Menu Translation Automation data.txt, original line 2263",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1166,菜远石斑球,Sautéed Sea Bass Balls with Shanghai Greens,"Menu Translation Automation data.txt, original line 2277",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1175,榄仁炒鱼环,Sautéed Minced Dace with Olive Seeds,"Menu Translation Automation data.txt, original line 2295",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1182,水煮鱼,Fish Filets in Hot Chili Oil,"Menu Translation Automation data.txt, original line 2309",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1193,石钵蟹黄豆腐,Stewed Crab Roe and Tofu in Stone Pot,"Menu Translation Automation data.txt, original line 2331",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1194,芥兰鲜鱿,Sautéed Squid with Chinese Broccoli,"Menu Translation Automation data.txt, original line 2333",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1208,烤鲶鱼,Roasted Fresh Catfish,"Menu Translation Automation data.txt, original line 2361",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1209,水煮鲜鱿,Fresh Squid in Hot Chili Oil,"Menu Translation Automation data.txt, original line 2363",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1211,野山珍鲈鱼,Perch with Mushrooms,"Menu Translation Automation data.txt, original line 2367",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1213,白灼虾,Scalded Prawns,"Menu Translation Automation data.txt, original line 2371",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1215,太白竹篓虾,Taibai Prawns in Bamboo Basket,"Menu Translation Automation data.txt, original line 2374",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1230,葱香荷兰豆,Sautéed Snow Peas with Scallion,"Menu Translation Automation data.txt, original line 2404",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1236,海茸墨鱼花,Sautéed Diced Cuttlefish and Seaweed,"Menu Translation Automation data.txt, original line 2416",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1240,红烧毛芋头,Braised Taro in Brown Sauce,"Menu Translation Automation data.txt, original line 2424",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1241,红枣蒸南瓜,Steamed Pumpkin with Chinese Dates,"Menu Translation Automation data.txt, original line 2426",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1242,猴头蘑扒菜心,Braised Shanghai Greens with Mushrooms,"Menu Translation Automation data.txt, original line 2428",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1244,琥珀香芹炒藕粒,Sautéed Diced Lotus Root with Celery and Walnuts,"Menu Translation Automation data.txt, original line 2432",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1248,鸡汤竹笙浸时蔬,Bamboo Fungus and Steamed Vegetable in Chicken Soup,"Menu Translation Automation data.txt, original line 2440",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1254,萝卜干炒腊肉,Sautéed Preserved Pork with Dried Turnip,"Menu Translation Automation data.txt, original line 2452",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1255,米汤豆苗,Sautéed Pea Sprouts in Rice Soup,"Menu Translation Automation data.txt, original line 2454",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1262,清炒/蒜茸西兰花,Sautéed Broccoli with/without Garlic,"Menu Translation Automation data.txt, original line 2468",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1265,肉末雪菜,Sautéed Potherb Mustard with Minced Pork,"Menu Translation Automation data.txt, original line 2474",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1277,乡村大丰收,Raw Vegetables Combination,"Menu Translation Automation data.txt, original line 2498",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1288,雪豆马蹄,Snow Peas with Water Chestnuts,"Menu Translation Automation data.txt, original line 2520",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1295,烫青菜,Scalded Green Vegetable,"Menu Translation Automation data.txt, original line 2534",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1301,客家小炒,"Sautéed Pork and Squid with Dried Turnip and Garlic, Hakka Style","Menu Translation Automation data.txt, original line 2546",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1302,韭菜炒豆干,Sautéed Leek with Dried Tofu,"Menu Translation Automation data.txt, original line 2548",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1306,龙须扒菜心,Sautéed Shanghai Greens with Asparagus,"Menu Translation Automation data.txt, original line 2556",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1308,口蘑菜胆,Stir-Fried Vegetable and Mushrooms,"Menu Translation Automation data.txt, original line 2560",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1309,白灼西兰花,Scalded Broccoli,"Menu Translation Automation data.txt, original line 2562",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1315,干烧四鲜,Dry-Braised Duck Feet with Duck Meat and Bamboo Shoots,"Menu Translation Automation data.txt, original line 2574",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1316,开水白菜,Steamed Chinese Cabbage in Supreme Soup,"Menu Translation Automation data.txt, original line 2576",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1321,麻酱笋条,Shredded Lettuce with Sesame Paste,"Menu Translation Automation data.txt, original line 2586",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1322,四川泡菜,"Pickles, Sichuan Style","Menu Translation Automation data.txt, original line 2588",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1345,葱烧黑木耳,Sautéed Black Fungus with Scallion,"Menu Translation Automation data.txt, original line 2633",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1349,黄豆芽炒豆腐,Sautéed Tofu with Bean Sprouts,"Menu Translation Automation data.txt, original line 2641",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1354,酱烧茄子,Braised Eggplant with Soy Bean Paste,"Menu Translation Automation data.txt, original line 2651",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1355,彩虹蒸豆腐,Steamed Tofu with Vegetables,"Menu Translation Automation data.txt, original line 2653",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1356,豉香尖椒炒豆干,Sautéed Dried Tofu with Hot Peppers in Black Bean Sauce,"Menu Translation Automation data.txt, original line 2655",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1359,宫保豆腐,Kung Pao Tofu,"Menu Translation Automation data.txt, original line 2660",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1366,芹菜炒香干,Sautéed Celery with Dried Tofu Slices,"Menu Translation Automation data.txt, original line 2673",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1372,香芹茶干,Sautéed Dried Tofu with Parsley,"Menu Translation Automation data.txt, original line 2685",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1373,雪菜炒豆皮,Sautéed Tofu Skin with Potherb Mustard,"Menu Translation Automation data.txt, original line 2687",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1378,左宗豆腐,General Tsuo's Tofu,"Menu Translation Automation data.txt, original line 2696",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1387,面筋百叶,Fried Wheat Gluten Puff and Tofu Skin,"Menu Translation Automation data.txt, original line 2713",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1391,鸡血豆腐,Stewed Tofu with Chicken Blood Cakes,"Menu Translation Automation data.txt, original line 2721",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1396,高汤炖官燕,Stewed Bird's Nest,"Menu Translation Automation data.txt, original line 2731",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1399,红烧蟹黄官燕,Braised Bird's Nest with Crab Roe,"Menu Translation Automation data.txt, original line 2737",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1400,红烧血燕,Braised Red Bird's Nest,"Menu Translation Automation data.txt, original line 2739",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1409,福寿炖燕窝,Braised Bird's Nest,"Menu Translation Automation data.txt, original line 2757",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1410,一品燕窝,Best Quality Bird's Nest Soup,"Menu Translation Automation data.txt, original line 2759",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1423,浓汤沙锅三鲜,"Soup of Sea Cucumber, Shrimps and Ham","Menu Translation Automation data.txt, original line 2787",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1425,沙茶鱼头煲,Braised Fish Head in Satay Sauce,"Menu Translation Automation data.txt, original line 2791",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1426,砂锅白菜粉丝,Chinese Cabbage and Vermicelli in Pottery Pot,"Menu Translation Automation data.txt, original line 2793",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1437,北菇海参煲,Black Mushrooms and Sea Cucumbers en Casserole,"Menu Translation Automation data.txt, original line 2815",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1442,柱侯牛腩煲,Braised Beef Brisket en Casserole,"Menu Translation Automation data.txt, original line 2825",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1461,台湾肉羹,"Shredded Pork and Squid Soup, Taiwan Style","Menu Translation Automation data.txt, original line 2861",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1465,浓汁三鲜,Three Delicacies Soup,"Menu Translation Automation data.txt, original line 2869",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1470,龙凤羹,Minced Chicken with Fish Soup,"Menu Translation Automation data.txt, original line 2879",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1475,豆苗枸杞竹笋汤,Pea Sprouts and Bamboo Shoot Soup with Chinese Wolfberry,"Menu Translation Automation data.txt, original line 2889",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1476,番茄蛋花汤,Tomato and Egg Soup,"Menu Translation Automation data.txt, original line 2891",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1488,山珍菌皇汤,Fungus and Mushroom Soup,"Menu Translation Automation data.txt, original line 2912",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1494,乌鱼蛋汤,Cuttlefish Roe Soup,"Menu Translation Automation data.txt, original line 2924",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1498,雪菜大汤黄鱼,Stewed Yellow Croaker with Bamboo Shoots and Potherb Mustard,"Menu Translation Automation data.txt, original line 2932",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1499,亚式浓香鸡汤,Rich Asian Chicken Broth（with Shitake and Enoki Mushrooms and Chinese Wolfberry）,"Menu Translation Automation data.txt, original line 2934",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1504,海鲜酸辣汤,Hot and Sour Seafood Soup,"Menu Translation Automation data.txt, original line 2944",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1518,鸭茸奶油蘑菇汤,Minced Duck Meat Soup with Mushrooms and Butter,"Menu Translation Automation data.txt, original line 2972",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1524,老酒菌汤,Mushroom and Aged Rice Wine Soup,"Menu Translation Automation data.txt, original line 2984",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1535,紫菜蛋花汤,Seaweed and Egg Soup,"Menu Translation Automation data.txt, original line 3005",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1549,红肠炒饭,Fried Rice with Egg and Sausage,"Menu Translation Automation data.txt, original line 3032",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1553,火腿炒饭,Fried Rice with Ham,"Menu Translation Automation data.txt, original line 3040",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1555,酱油肉丝炒饭,Fried Rice with Shredded Pork in Soy Sauce,"Menu Translation Automation data.txt, original line 3044",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1557,腊肉炒饭,Fried Rice with Preserved Pork,"Menu Translation Automation data.txt, original line 3048",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1562,青椒牛肉蛋炒饭,"Fried Rice with Egg, Beef and Green Pepper","Menu Translation Automation data.txt, original line 3057",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1572,泰汁银雪鱼饭,Rice with Codfish in Thai Sauce,"Menu Translation Automation data.txt, original line 3077",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1574,招牌羔蟹肉炒饭,Fried Rice with Crab Meat,"Menu Translation Automation data.txt, original line 3081",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1575,青叶炒饭,Fried Rice with Pork and Vegetables,"Menu Translation Automation data.txt, original line 3083",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1587,可乐鸡饭,Rice with Stewed Chicken in Coke,"Menu Translation Automation data.txt, original line 3107",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1592,辣子鸡饭,Rice with Chicken and Chili and Pepper,"Menu Translation Automation data.txt, original line 3117",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1594,咖喱鸡饭,Rice with Curry Chicken,"Menu Translation Automation data.txt, original line 3121",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1597,黑椒牛柳饭,Rice with Beef and Black Pepper,"Menu Translation Automation data.txt, original line 3127",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1602,海鲜虾仁汤面,Seafood Soup Noodles,"Menu Translation Automation data.txt, original line 3137",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1603,什锦汤面,Mixed Meat with Vegetables Soup Noodles,"Menu Translation Automation data.txt, original line 3139",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1605,红烧排骨汤面,Soup Noodles with Spare Ribs,"Menu Translation Automation data.txt, original line 3143",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1608,虾球清汤面,Noodle Soup with Shrimp Balls,"Menu Translation Automation data.txt, original line 3149",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1610,雪菜肉丝汤面,Noodle Soup with Shredded Pork and Potherb Mustard,"Menu Translation Automation data.txt, original line 3153",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1614,周公三鲜浓汤面,"Noodle Soup with Fish Maw, Abalone and Sea Cucumber","Menu Translation Automation data.txt, original line 3161",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1618,鸡丝炒面,Fried Noodles with Shredded Chicken,"Menu Translation Automation data.txt, original line 3169",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1619,梅樱海鲜香炒面,Fried Noodles with Seafood,"Menu Translation Automation data.txt, original line 3171",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1634,担担面,"Noodles, Sichuan Style","Menu Translation Automation data.txt, original line 3201",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1635,担仔面,"Hanker's Noodle Soup, Taiwan Style","Menu Translation Automation data.txt, original line 3203",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1642,红烧牛腩面,Braised Beef Brisket Noodles,"Menu Translation Automation data.txt, original line 3217",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1643,黄金大排面,Noodles with Fried Spare Ribs,"Menu Translation Automation data.txt, original line 3219",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1647,蘑菇面,Noodles with Mushroom Noodles,"Menu Translation Automation data.txt, original line 3227",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1650,茄丁肉酱手擀面,Handmade Noodles with Minced Pork and Diced Eggplant,"Menu Translation Automation data.txt, original line 3233",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1659,虾排乌冬面,Japanese Noodles with Prawns,"Menu Translation Automation data.txt, original line 3251",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1662,阳春面,Plain Noodles,"Menu Translation Automation data.txt, original line 3257",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1666,干炒牛河,Stir-Fried Rice Noodles with Beef,"Menu Translation Automation data.txt, original line 3264",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1682,鸭丝上汤米粉,Rice Noodle Soup with Shredded Duck,"Menu Translation Automation data.txt, original line 3296",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1688,猪肉茴香水饺,Jiaozi Stuffed with Pork and Fennel,"Menu Translation Automation data.txt, original line 3308",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1691,猪肉西葫芦水饺,Jiaozi Stuffed with Pork and Marrow,"Menu Translation Automation data.txt, original line 3314",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1697,笋尖鲜虾饺,Steamed Jiaozi with Shrimp and Bamboo Shoots,"Menu Translation Automation data.txt, original line 3326",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1707,蜜汁叉烧包,Steamed Honey BBQ Pork Bun,"Menu Translation Automation data.txt, original line 3344",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1719,鲜虾生肉包,Steamed Bun Stuffed with Shrimps and Pork,"Menu Translation Automation data.txt, original line 3367",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1726,三鲜水煎包,Pan-Fried Buns with Three Delicacies,"Menu Translation Automation data.txt, original line 3381",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1732,红薯金饼,Fried Sweet Potato Cake,"Menu Translation Automation data.txt, original line 3393",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1736,肉松松饼,Shredded Pork Puff,"Menu Translation Automation data.txt, original line 3401",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1740,土豆饼,Potato Cake,"Menu Translation Automation data.txt, original line 3408",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1741,芝麻大饼,Pan-Fried Sesame Cake,"Menu Translation Automation data.txt, original line 3409",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1742,芋头饼,Deep-Fried Taro Cake,"Menu Translation Automation data.txt, original line 3411",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1753,炸南瓜饼,Deep-Fried Pumpkin Cake,"Menu Translation Automation data.txt, original line 3432",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1755,饼香肉酱鱼籽,Cake with Minced Meat and Fish Roe,"Menu Translation Automation data.txt, original line 3436",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1757,炸圈饼,Doughnut,"Menu Translation Automation data.txt, original line 3440",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1759,烙饼,Flapjack,"Menu Translation Automation data.txt, original line 3443",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1768,肉丝炸春卷,Spring Rolls Stuffed with Shredded Pork,"Menu Translation Automation data.txt, original line 3460",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1771,酸甜炸春卷,Deep-Fried Spring Rolls with Sweet and Sour Sauce,"Menu Translation Automation data.txt, original line 3466",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1772,芋丝炸春卷,Deep-Fried Taro Spring Rolls,"Menu Translation Automation data.txt, original line 3468",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1778,牛肉锅贴,Guotie Stuffed with Beef,"Menu Translation Automation data.txt, original line 3480",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1779,生煎锅贴,Guotie Stuffed with Pork,"Menu Translation Automation data.txt, original line 3482",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1781,脆炸芋头糕,Fried Taro Cake,"Menu Translation Automation data.txt, original line 3486",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1782,冻马蹄糕,Water Chestnut Jelly,"Menu Translation Automation data.txt, original line 3487",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1786,黄油马拉糕,Steamed Brown Sugar Cake,"Menu Translation Automation data.txt, original line 3493",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1790,果皇糕,Baked Fruit Cake,"Menu Translation Automation data.txt, original line 3501",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1798,生煎馒头,Pan-Fried Steamed Bun,"Menu Translation Automation data.txt, original line 3517",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1805,黑米小窝头,Wotou with Black Rice （ Steamed Black Rice Bun）,"Menu Translation Automation data.txt, original line 3530",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1815,小米金瓜粥,Millet Congee with Pumpkin,"Menu Translation Automation data.txt, original line 3548",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1824,松子叉烧酥,BBQ Pork Pastry with Pine Nuts,"Menu Translation Automation data.txt, original line 3564",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1825,香酥韭菜盒,Crispy Shrimp Dumplings with Leek,"Menu Translation Automation data.txt, original line 3566",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1829,蛋黄酥,Egg-Yolk Puff,"Menu Translation Automation data.txt, original line 3574",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1833,鸭油萝卜丝酥,Pan-Fried Turnip Cake with Duck Oil,"Menu Translation Automation data.txt, original line 3580",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1834,北京鸡汤馄饨,"Wonton in Chicken Soup, Beijing Style","Menu Translation Automation data.txt, original line 3582",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1835,菜肉大馄饨,Pork and Vegetable Wonton,"Menu Translation Automation data.txt, original line 3584",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1838,虾肉云吞汤,Shrimp Wonton Soup,"Menu Translation Automation data.txt, original line 3589",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1841,红油抄手,Meat Dumplings in Spicy Sauce,"Menu Translation Automation data.txt, original line 3594",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1848,元宵,Yuanxiao （Glutinous Rice Balls for Lantern Festival）,"Menu Translation Automation data.txt, original line 3608",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1851,香肠卷,Sausage Rolls,"Menu Translation Automation data.txt, original line 3614",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1861,牛肉串,Beef Kebabs,"Menu Translation Automation data.txt, original line 3632",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1863,虾吐司,Shrimp Toast,"Menu Translation Automation data.txt, original line 3634",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1865,锦绣糯米鸡,Steamed Glutinous Rice Stuffed with Chicken,"Menu Translation Automation data.txt, original line 3637",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1868,北京炒肝,"Stewed Liver, Beijing Style","Menu Translation Automation data.txt, original line 3643",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1878,蚝皇鲜竹卷,Steamed Tofu Skin Rolls with Oyster Sauce,"Menu Translation Automation data.txt, original line 3663",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1881,南瓜团子,Pumpkin Dumplings,"Menu Translation Automation data.txt, original line 3669",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1884,豌豆黄,Pea Cake,"Menu Translation Automation data.txt, original line 3675",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1891,疙瘩汤,Dough Drop and Assorted Vegetable Soup,"Menu Translation Automation data.txt, original line 3686",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1898,精品点心六种,Refined Assorted Dim Sum （Six Kinds）,"Menu Translation Automation data.txt, original line 3698",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1899,水果醪糟,Fermented Glutinous Rice Soup with Fresh Fruits,"Menu Translation Automation data.txt, original line 3700",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1900,南瓜酪,Pumpkin Pastry,"Menu Translation Automation data.txt, original line 3702",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1902,双皮樱桃盏,Cheese and Egg Cake,"Menu Translation Automation data.txt, original line 3705",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1904,艾窝窝,Aiwowo （Steamed Rice Cakes with Sweet Stuffing）,"Menu Translation Automation data.txt, original line 3709",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1908,虾片,Prawn Crackers,"Menu Translation Automation data.txt, original line 3717",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1911,豆浆,Soybean Milk,"Menu Translation Automation data.txt, original line 3722",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1914,巧克力松饼,Chocolate Muffins,"Menu Translation Automation data.txt, original line 3726",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1928,水果盘,Fresh Fruit Platter,"Menu Translation Automation data.txt, original line 3752",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1931,果茶山药,Chinese Yam and Nectar,"Menu Translation Automation data.txt, original line 3758",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1943,冰镇三果,Iced Fruits,"Menu Translation Automation data.txt, original line 3782",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1946,8年香雕绍兴酒,Xiangdiao Shaoxing Medium Sweet （8 Years）,"Menu Translation Automation data.txt, original line 3787",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1947,陈年彩坛花雕,Caitan Huadiao Medium Sweet,"Menu Translation Automation data.txt, original line 3789",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1955,女儿红18年,Nu'er Hong（18 Years）,"Menu Translation Automation data.txt, original line 3805",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1959,二锅头,Erguotou（Superior 500ml 56°）,"Menu Translation Automation data.txt, original line 3812",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1963,红星珍品二锅头（500毫升52度）,Red Star Zhenpin Erguotou （500ml 52°）,"Menu Translation Automation data.txt, original line 3820",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1970,酒鬼52度,Jiu Gui（500ml 52°）,"Menu Translation Automation data.txt, original line 3834",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1977,贵州醇,Guizhou Chun,"Menu Translation Automation data.txt, original line 3848",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1983,康雍乾御冠酒,Kang Yong Qian Imperial Crown,"Menu Translation Automation data.txt, original line 3859",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-1995,五粮液39度,Wuliangye （39°）,"Menu Translation Automation data.txt, original line 3882",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2005,燕京扎啤,Yanjing Draught,"Menu Translation Automation data.txt, original line 3899",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2007,北京生啤,Beijing Draught Beer,"Menu Translation Automation data.txt, original line 3902",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2008,哈尔滨啤酒,Harbin Beer,"Menu Translation Automation data.txt, original line 3904",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2013,老虎啤酒,Tiger,"Menu Translation Automation data.txt, original line 3909",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2015,92年长城干红葡萄酒,Great Wall Red Wine （Year 1992）,"Menu Translation Automation data.txt, original line 3911",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2017,95年张裕卡斯特干红,Changyu Castel （Year 1995）,"Menu Translation Automation data.txt, original line 3915",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2022,长城A区（长城红葡萄酒，中国）,Great Wall Cabernet Sauvignon,"Menu Translation Automation data.txt, original line 3925",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2031,沙城长城干红一星,Great Wall Dry Red （One-Star）,"Menu Translation Automation data.txt, original line 3943",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2034,龙徽干白,Dragon Seal Dry White,"Menu Translation Automation data.txt, original line 3949",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2039,龙徽汽酒,Dragon Seal Sparkling Wine,"Menu Translation Automation data.txt, original line 3959",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2048,王朝干红,Dynasty Dry Red,"Menu Translation Automation data.txt, original line 3977",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2052,苦艾酒,Absinth,"Menu Translation Automation data.txt, original line 3984",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2055,（红）马天尼（甜）,"Sweet Martini , Italy","Menu Translation Automation data.txt, original line 3989",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2056,飘仙1号,Pimm's No.1,"Menu Translation Automation data.txt, original line 3991",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2069,人头马VSOP,Remy Martin VSOP,"Menu Translation Automation data.txt, original line 4011",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2071,人头马俱乐部,Remy Martin Club,"Menu Translation Automation data.txt, original line 4015",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2072,人头马特级,Club de Remy,"Menu Translation Automation data.txt, original line 4017",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2074,轩尼诗VSOP,Hennessy VSOP,"Menu Translation Automation data.txt, original line 4019",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2078,爱尔兰威士忌,Irish Whiskey,"Menu Translation Automation data.txt, original line 4026",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2108,哥顿,Gordon's,"Menu Translation Automation data.txt, original line 4070",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2112,白加得151,"Bacardi 151, Jamaica","Menu Translation Automation data.txt, original line 4076",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2123,红牌伏特加,Stolichnaya Vodka,"Menu Translation Automation data.txt, original line 4097",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2131,瑞典伏特加,Absolut,"Menu Translation Automation data.txt, original line 4112",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2136,龙舌兰烈酒,Tequila Sauza,"Menu Translation Automation data.txt, original line 4121",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2138,豪师快活金,Jose Cuervo Gold,"Menu Translation Automation data.txt, original line 4124",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2144,安定宝,Underberg,"Menu Translation Automation data.txt, original line 4136",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2155,君度甜酒,Cointreau,"Menu Translation Automation data.txt, original line 4151",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2167,日本清酒,Sake,"Menu Translation Automation data.txt, original line 4165",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2168,爱尔兰啤酒,Guinness,"Menu Translation Automation data.txt, original line 4166",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2171,高仕,"Grolsch, Holland","Menu Translation Automation data.txt, original line 4169",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2178,草莓玛格丽特,Strawberry Margarita,"Menu Translation Automation data.txt, original line 4179",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2184,黑俄罗斯,Black Russian,"Menu Translation Automation data.txt, original line 4187",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2190,罗布?罗伊,Rob Roy,"Menu Translation Automation data.txt, original line 4194",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2194,天使之吻,Angel's Kiss,"Menu Translation Automation data.txt, original line 4198",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2202,埃玛娜精选-马西酒园,Masi Amarone DOC,"Menu Translation Automation data.txt, original line 4209",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2214,贝萨诺芭贝尔,Bersano Piemonte Barbera DOC,"Menu Translation Automation data.txt, original line 4231",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2217,奔富酒园洛神山庄谢蜜雍莎当妮,Penfolds Rawson's Retreat Semillon Chardonnay,"Menu Translation Automation data.txt, original line 4237",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2222,宝力白-约瑟.杜华酒园,Josefh Drouhin Pouilly A.O.C.,"Menu Translation Automation data.txt, original line 4247",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2230,杜驰梅洛,Vini Della Duchea Merlot,"Menu Translation Automation data.txt, original line 4263",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2245,古佳乐世家（罗纳山麓，法国）,"E.Guigal Cotes du Rhone AOC, Rhone Valley, France","Menu Translation Automation data.txt, original line 4292",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2252,禾富酒园—黄牌苏维翁,Wolf Blass Yellow Label Cabernet Sauvignon,"Menu Translation Automation data.txt, original line 4306",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2258,嘉欢舍利（些厘）,Cream Sherry,"Menu Translation Automation data.txt, original line 4317",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2264,卡本妮维翁（迈朴山谷，智利),"Cabernet Sauvignon Conchay Toro Casillero del Diablo"" Chile""","Menu Translation Automation data.txt, original line 4328",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2268,考维酒园精选白干,Calvet Reserbe Bordeaux Bianc A O C,"Menu Translation Automation data.txt, original line 4336",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2273,罗纳谷红-迈克尔.夏菩提尔酒园,"M.ChapoutierBelleruche""Coles Du Rhone""","Menu Translation Automation data.txt, original line 4346",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2275,鲁芬诺酒园—都盖基尼蒂经典,Ruffino Chianti Classico Reserva,"Menu Translation Automation data.txt, original line 4350",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2276,路易亚都世家酒园—勃根蒂黑皮诺,Louis Jadot Bourgogne Rouge Piont Noir,"Menu Translation Automation data.txt, original line 4352",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2278,罗伯特蒙大菲酒园—木桥苏维翁,Robert Mondavi Woodbridge Cabernet Sauvignon,"Menu Translation Automation data.txt, original line 4356",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2280,玛格丽特河苏维翁/梅洛-艾文泰德酒园,Evans and Tate Margaret River Cabernet/Merlot,"Menu Translation Automation data.txt, original line 4360",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2286,酩悦玫瑰香槟,Moet Et Chandon Rose Brut Imperial,"Menu Translation Automation data.txt, original line 4372",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2287,酩悦香槟,Moet Et Chandon Brut Imperial,"Menu Translation Automation data.txt, original line 4374",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2290,马西酒园—威尼斯红,Masi Modello,"Menu Translation Automation data.txt, original line 4380",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2292,木马酒园—红带香槟,Mumm Cordon Rouge Brut,"Menu Translation Automation data.txt, original line 4383",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2294,诺顿酒园—梅洛,Norton Merlot,"Menu Translation Automation data.txt, original line 4387",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2299,苏维翁白，欧克地区,Flower Label Georges du Boeuf Sauvignon Blanc,"Menu Translation Automation data.txt, original line 4396",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2310,莎莲娜莎瑞斯,Salena Shiraz,"Menu Translation Automation data.txt, original line 4417",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2313,莎瑞斯发泡葡萄酒,Banrock Station Sparkling Shiraz,"Menu Translation Automation data.txt, original line 4422",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2316,圣地苏维翁布朗克,Caliterra Sauviggnon Blanc,"Menu Translation Automation data.txt, original line 4427",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2333,冰露矿泉水,Ice Dew Spring Water,"Menu Translation Automation data.txt, original line 4461",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2334,火山泉矿泉水,Volcano Spring Spring Water,"Menu Translation Automation data.txt, original line 4463",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2336,崂山带汽矿泉水,Laoshan Spring Water（Sparkling）,"Menu Translation Automation data.txt, original line 4467",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2338,雀巢矿泉水,La Vie Spring Water,"Menu Translation Automation data.txt, original line 4471",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2344,牙买加咖啡,Jamaican Coffee,"Menu Translation Automation data.txt, original line 4483",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2353,法式滴滤咖啡,French Coffee,"Menu Translation Automation data.txt, original line 4497",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2361,冰薄荷咖啡,Iced Mint Coffee,"Menu Translation Automation data.txt, original line 4509",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2367,果味卡布奇诺,Fruit Cappuccino,"Menu Translation Automation data.txt, original line 4521",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2372,冰焦糖咖啡拿铁,Iced Caramel Latté,"Menu Translation Automation data.txt, original line 4530",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2377,冰果味咖啡拿铁,Iced Fruit Latté,"Menu Translation Automation data.txt, original line 4540",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2386,樱桃咖啡拿铁,Cherry Latté,"Menu Translation Automation data.txt, original line 4555",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2388,榛子咖啡拿铁,Hazelnut Latté,"Menu Translation Automation data.txt, original line 4558",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2395,蜜桃冰美式咖啡,Iced Peach Americano,"Menu Translation Automation data.txt, original line 4570",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2396,香蕉冰美式,Iced Banana Americano,"Menu Translation Automation data.txt, original line 4572",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2397,冰摩卡,Iced Mochaccino,"Menu Translation Automation data.txt, original line 4574",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2401,芒果摩卡咖啡,Mango Mocha,"Menu Translation Automation data.txt, original line 4580",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2409,碳烧咖啡,Charcoal Coffee,"Menu Translation Automation data.txt, original line 4593",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2414,玫瑰夫人咖啡,Rose Lady Coffee,"Menu Translation Automation data.txt, original line 4601",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2416,瑞士冰咖啡,Iced Swiss Coffee,"Menu Translation Automation data.txt, original line 4605",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2426,西湖龙井,Xihu Longjing Tea （Green Tea）,"Menu Translation Automation data.txt, original line 4619",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2431,大红袍,Dahongpao Tea（Wuyi Mountain Rock Tea）,"Menu Translation Automation data.txt, original line 4629",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2434,台湾冻顶乌龙,Taiwan Dongding Oolong Tea,"Menu Translation Automation data.txt, original line 4635",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2436,台湾人参乌龙,Taiwan Ginsen Oolong Tea,"Menu Translation Automation data.txt, original line 4639",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2438,大白毫,White Milli- Silver Needle Tea,"Menu Translation Automation data.txt, original line 4643",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2440,茉莉大白毫,Jasmine Silver Needle Tea,"Menu Translation Automation data.txt, original line 4646",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2450,伯爵茶,Earl Grey Tea,"Menu Translation Automation data.txt, original line 4662",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2451,薄荷锡兰茶,Mint Tea,"Menu Translation Automation data.txt, original line 4663",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2452,冻顶乌龙,Dongding Oolong Tea,"Menu Translation Automation data.txt, original line 4664",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2453,绿毛峰,Lvmaofeng Tea,"Menu Translation Automation data.txt, original line 4666",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2459,菊花茶,Chrysanthemum Tea,"Menu Translation Automation data.txt, original line 4676",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2462,冰奶茶,Iced Milk Tea,"Menu Translation Automation data.txt, original line 4681",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2466,草莓奶茶,Strawberry Milk Tea,"Menu Translation Automation data.txt, original line 4688",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2474,菠萝冰茶,Iced Pineapple Tea,"Menu Translation Automation data.txt, original line 4700",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2482,百香果汁,Passion Fruit Juice,"Menu Translation Automation data.txt, original line 4713",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2484,菠萝汁,Pineapple Juice,"Menu Translation Automation data.txt, original line 4716",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2487,纯木瓜汁,Papaya Juice,"Menu Translation Automation data.txt, original line 4719",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2494,葡萄汁,Grape Juice,"Menu Translation Automation data.txt, original line 4731",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2503,汇源梨汁,Huiyuan Pear Juice,"Menu Translation Automation data.txt, original line 4744",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2506,新奇士橙汁,Sunkist Orange Juice,"Menu Translation Automation data.txt, original line 4750",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2508,鲜榨果汁,Fresh Juice,"Menu Translation Automation data.txt, original line 4754",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2514,山楂胡萝卜汁,Hawthorn and Carrot Juice,"Menu Translation Automation data.txt, original line 4764",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2517,苦瓜汁,Bitter Melon Juice,"Menu Translation Automation data.txt, original line 4770",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2522,凤梨柠檬芹,"Pineapple, Lemon and Celery Juice","Menu Translation Automation data.txt, original line 4778",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2535,青柠汁,Lemon Juice,"Menu Translation Automation data.txt, original line 4797",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2536,伏特加橙汁,Vodka & Orange,"Menu Translation Automation data.txt, original line 4798",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2537,伏特加苏打,Vodka & Soda,"Menu Translation Automation data.txt, original line 4800",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2540,伏特可乐,Vodka & Coke,"Menu Translation Automation data.txt, original line 4803",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2545,热牛奶,Hot Milk,"Menu Translation Automation data.txt, original line 4811",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2549,蒙牛酸奶,Mengniu Yoghurt,"Menu Translation Automation data.txt, original line 4816",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2552,木瓜奶汁,Papaya Milk Juice,"Menu Translation Automation data.txt, original line 4822",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2553,巧克力奶,Hot Chocolate Milk,"Menu Translation Automation data.txt, original line 4824",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2563,巧克力奶昔,Chocolate Milkshake,"Menu Translation Automation data.txt, original line 4844",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2564,咖啡奶昔,Coffee Milkshake,"Menu Translation Automation data.txt, original line 4846",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2568,乌龙茶（无糖型）,Oolong Tea （Sugar Free）,"Menu Translation Automation data.txt, original line 4854",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2571,芒果牛奶搅滑冰,Mango and Milk Blended with Ice,"Menu Translation Automation data.txt, original line 4862",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2573,西瓜牛奶搅滑冰,Watermelon and Milk Blended with Ice,"Menu Translation Automation data.txt, original line 4866",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2580,木瓜牛奶蛋黄汁,Papaya Milk with Egg Yolk,"Menu Translation Automation data.txt, original line 4879",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2583,胡萝卜蛋奶,Carrot-Flavoured Egg-Milk,"Menu Translation Automation data.txt, original line 4885",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2589,冰沙,Sorbet,"Menu Translation Automation data.txt, original line 4894",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2594,腌熏三文鱼,Smoked Salmon,"Menu Translation Automation data.txt, original line 4903",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2603,奶油胡萝卜汤,Cream of Carrot Soup,"Menu Translation Automation data.txt, original line 4917",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2604,奶油芦笋汤,Cream of Asparagus Soup,"Menu Translation Automation data.txt, original line 4919",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2608,法式洋葱汤,French Onion Soup,"Menu Translation Automation data.txt, original line 4927",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2610,匈牙利浓汤,Hungarian Goulash,"Menu Translation Automation data.txt, original line 4931",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2611,香浓牛尾汤,Oxtail Soup,"Menu Translation Automation data.txt, original line 4933",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2621,炸培根鸡肉卷,Deep-Fried Chicken and Bacon Rolls,"Menu Translation Automation data.txt, original line 4951",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2624,烤瓤火鸡,Roast Stuffed Turkey,"Menu Translation Automation data.txt, original line 4957",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2626,烤柠檬鸡腿配炸薯条,Roasted Lemon Marinade Chicken Leg with French Fries,"Menu Translation Automation data.txt, original line 4961",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2628,咖喱鸡,Chicken Curry,"Menu Translation Automation data.txt, original line 4965",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2629,秘制鸭胸配黑菌炒土豆,Pan-Fried Duck Breast with Sautéed Potatoes and Truffles,"Menu Translation Automation data.txt, original line 4966",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2630,火腿煎蛋,Fried Egg with Ham,"Menu Translation Automation data.txt, original line 4968",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2631,洛林乳蛋饼,Quiche Lorraine,"Menu Translation Automation data.txt, original line 4970",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2643,香煎奥斯卡仔牛排,Pan-Fried Veal Steak Oscar in Hollandaise Sauce,"Menu Translation Automation data.txt, original line 4988",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2650,烧烤排骨,BBQ Spare Ribs,"Menu Translation Automation data.txt, original line 4999",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2662,扒挪威三文鱼排,Grilled Norwegian Salmon Filet,"Menu Translation Automation data.txt, original line 5020",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2663,三文鱼扒配青柠黄油,Grilled Salmon with Lime and Butter,"Menu Translation Automation data.txt, original line 5022",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2666,烤三文鱼柳配香草汁和黑橄榄酱,Roasted Salmon Filet in Pesto and Black Olive Purée,"Menu Translation Automation data.txt, original line 5028",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2668,煎红加吉鱼排,Grilled Sea Bream Filet,"Menu Translation Automation data.txt, original line 5032",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2670,扒大虾,Grilled King Prawns,"Menu Translation Automation data.txt, original line 5036",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2674,香炸西班牙鱿鱼圈,Deep-Fried Squid Rings,"Menu Translation Automation data.txt, original line 5044",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2680,海鲜比萨,Seafood Pizza,"Menu Translation Automation data.txt, original line 5056",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2683,意大利奶酪馄饨,Cheese Ravioli in Herbed Cream Sauce,"Menu Translation Automation data.txt, original line 5061",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2686,阿拉伯蔬菜黄米饭,Couscous with Vegetables,"Menu Translation Automation data.txt, original line 5066",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2695,里昂那土豆,Lyonnaise Potato,"Menu Translation Automation data.txt, original line 5078",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2700,袋子包,Pita Bread Plain,"Menu Translation Automation data.txt, original line 5086",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2706,长法棍,French Baguette,"Menu Translation Automation data.txt, original line 5093",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2717,咖啡奶酪蛋糕,Coffee Cheese Cake,"Menu Translation Automation data.txt, original line 5113",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2730,杏仁多纳圈,Almond Donuts,"Menu Translation Automation data.txt, original line 5135",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2731,牛奶巧克力多纳圈,Milk Chocolate Donuts,"Menu Translation Automation data.txt, original line 5136",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2732,鲜水果配沙巴洋,Fruit with Sabayon,"Menu Translation Automation data.txt, original line 5138",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2740,果仁布朗尼,Walnut Brownies,"Menu Translation Automation data.txt, original line 5151",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2748,巧克力冰淇淋,Chocolate Ice Cream,"Menu Translation Automation data.txt, original line 5164",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2753,白扣羊肉,boiled mutton,"Menu Translation Automation data.txt, original line 5173",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2754,爆牛肚,fried trips,"Menu Translation Automation data.txt, original line 5174",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2756,冰糖肘子,pork joint stewed with rock sugar,"Menu Translation Automation data.txt, original line 5177",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2762,炒肉片,fried pork sliced,"Menu Translation Automation data.txt, original line 5189",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2764,炒肉丝,fried shredded pork,"Menu Translation Automation data.txt, original line 5192",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2765,炒猪肝,fried pork liver,"Menu Translation Automation data.txt, original line 5194",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2768,豉汁牛肉,fried beef with soy bean sauce,"Menu Translation Automation data.txt, original line 5199",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2769,葱爆肉丁,sliced pork with scallion,"Menu Translation Automation data.txt, original line 5201",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2771,葱爆羊肉,fried mutton slice with green scallion,"Menu Translation Automation data.txt, original line 5205",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2774,冬笋炒肉丝,asute shredded pork with bamboo shoots,"Menu Translation Automation data.txt, original line 5211",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2778,炖猪蹄,stewed pig’s trotters,"Menu Translation Automation data.txt, original line 5219",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2789,红烧蹄筋,braised tendon with brown sauce,"Menu Translation Automation data.txt, original line 5240",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2807,椒酱肉,mixed meat with chilli,"Menu Translation Automation data.txt, original line 5273",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2816,焖牛肉,pot roast beef,"Menu Translation Automation data.txt, original line 5290",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2817,米粉蒸肉,steamed pork with rice flower,"Menu Translation Automation data.txt, original line 5291",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2818,蜜汁火腿,steamed ham with honey sauce,"Menu Translation Automation data.txt, original line 5293",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2823,肉末,minced meat,"Menu Translation Automation data.txt, original line 5301",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2832,软炸里脊,soft-fried fillet,"Menu Translation Automation data.txt, original line 5316",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2834,砂锅丸子,meat balls en casserole,"Menu Translation Automation data.txt, original line 5319",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2836,时蔬炒牛肉,sauteed sliced beef with seasonal greens,"Menu Translation Automation data.txt, original line 5323",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2837,涮羊肉,instant-boiled mutton Mongolian hot pot,"Menu Translation Automation data.txt, original line 5325",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2838,手抓羊肉,boiled mutton,"Menu Translation Automation data.txt, original line 5327",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2854,炸丸子,deep-fried meatballs,"Menu Translation Automation data.txt, original line 5356",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2859,烧饼,Clay oven rolls,"Menu Translation Automation data.txt, original line 5366",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2862,馒头,Steamed buns,"Menu Translation Automation data.txt, original line 5371",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2868,蛋炒饭,Fried rice with egg,"Menu Translation Automation data.txt, original line 5381",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2870,麻辣面,Spicy hot noodles,"Menu Translation Automation data.txt, original line 5384",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2873,榨菜肉丝面,"Pork , pickled mustard green noodles","Menu Translation Automation data.txt, original line 5389",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2875,紫菜汤,Seaweed soup,"Menu Translation Automation data.txt, original line 5392",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2876,牡蛎汤,Oyster soup,"Menu Translation Automation data.txt, original line 5393",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2877,蛋花汤,Egg & vegetable soup,"Menu Translation Automation data.txt, original line 5394",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2885,火锅,Hot pot,"Menu Translation Automation data.txt, original line 5405",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2886,白斩鸡,boiled chicken,"Menu Translation Automation data.txt, original line 5406",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2891,炒鸡片,stir-fried chicken slices,"Menu Translation Automation data.txt, original line 5415",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2899,红扒鸡,braised chicken in brown sauce,"Menu Translation Automation data.txt, original line 5435",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2907,辣椒炒鸡块,stir-fried diced chicken with green pepper,"Menu Translation Automation data.txt, original line 5453",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no
+MENU-2920,樟茶鸭,smoked duck,"Menu Translation Automation data.txt, original line 5480",https://github.com/pythonik/Menu-Translation-Automation,2026-11-29,,,no

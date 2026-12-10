@@ -1,0 +1,1125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="An interactive corpus explorer of Chinese dish-name translation strategies."
+    >
+    <link rel="icon" href="data:,">
+    <title>Translating the Chinese Table</title>
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261130-12">
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Translating the Chinese Table">
+          <span class="brand-mark" aria-hidden="true">譯</span>
+          <span class="brand-copy">
+            <strong data-i18n="brand.title">Translating the Chinese Table</strong>
+            <small data-i18n="brand.subtitle">Translation strategy corpus</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-button"
+          id="mobileMenuButton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span data-i18n="nav.menu">Menu</span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+          <a href="#home" data-route-link="home" data-i18n="nav.home">Home</a>
+          <a href="#explorer" data-route-link="explorer" data-i18n="nav.explorer">Explorer</a>
+          <a href="#ingredient-lab" data-route-link="ingredient-lab" data-i18n="nav.ingredients">Ingredient lab</a>
+          <a href="#codebook" data-route-link="codebook" data-i18n="nav.codebook">Codebook</a>
+          <a href="#report" data-route-link="report" data-i18n="nav.report">Learning report</a>
+          <a href="#ai-use" data-route-link="ai-use" data-i18n="nav.ai">AI use</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="login-button" id="authOpen" type="button">
+            <span data-i18n="auth.login">Log in</span>
+          </button>
+          <div class="language-picker">
+            <button
+              class="language-toggle"
+              id="languageToggle"
+              type="button"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-label="Switch interface language"
+            >
+              <span id="languageCurrent">EN</span>
+              <span aria-hidden="true">▾</span>
+            </button>
+            <div class="language-menu" id="languageMenu" role="menu" hidden>
+              <button type="button" role="menuitemradio" data-language="en" aria-checked="true">English</button>
+              <button type="button" role="menuitemradio" data-language="zh-Hans" aria-checked="false">简体中文</button>
+              <button type="button" role="menuitemradio" data-language="zh-Hant" aria-checked="false">繁體中文</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <section class="route-page home-page" data-route="home">
+        <div class="hero">
+          <div class="hero-copy">
+            <h1 data-i18n="home.title">What happens when a dish crosses languages?</h1>
+            <p class="hero-lead" data-i18n="home.lead">
+              A bilingual explorer of how Chinese dish names are translated, explained,
+              borrowed and transformed for English-speaking diners.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#explorer" data-i18n="home.explore">
+                Explore the corpus
+              </a>
+              <a class="button button-secondary" href="#report" data-i18n="home.report">
+                Read the learning report
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Food photography">
+            <figure
+              class="photo-card photo-primary"
+              data-gallery-open
+              role="button"
+              tabindex="0"
+              aria-label="Browse the dish gallery"
+            >
+              <img
+                src="assets/images/mapo-tofu.jpg"
+                alt="A bowl of mapo tofu"
+                width="1280"
+                height="854"
+              >
+              <figcaption>
+                <span>Mapo Tofu</span>
+                <small data-i18n="home.photoCaption">Photo: Sichuanfoodlover, CC BY-SA 4.0</small>
+              </figcaption>
+            </figure>
+            <figure
+              class="photo-card photo-secondary"
+              data-gallery-open
+              role="button"
+              tabindex="0"
+              aria-label="Browse the dish gallery"
+            >
+              <img
+                src="assets/images/kung-pao-chicken-web.jpg"
+                alt="Kung Pao chicken served at a restaurant"
+                width="1400"
+                height="934"
+              >
+              <figcaption>
+                <span>Kung Pao Chicken</span>
+                <small data-i18n="home.photoCaption2">Photo: N509FZ, CC BY-SA 4.0</small>
+              </figcaption>
+            </figure>
+            <div class="photo-note">
+              <span class="photo-note-value" data-stat="sample">550</span>
+              <span data-i18n="home.photoNote">sampled bilingual menu entries</span>
+              <button
+                class="gallery-trigger"
+                type="button"
+                data-gallery-open
+                data-i18n="gallery.open"
+              >Browse dish gallery</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="section stats-section">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="home.atGlance">At a glance</p>
+            <h2 data-i18n="home.scaleTitle">A small corpus with a wide semantic range</h2>
+          </div>
+          <div class="stat-grid">
+            <article class="stat-card">
+              <strong class="stat-value" data-stat="sample">550</strong>
+              <span data-i18n="home.statEntries">current corpus entries</span>
+            </article>
+            <article class="stat-card">
+              <strong class="stat-value" data-stat="pool">2,922</strong>
+              <span data-i18n="home.statPool">candidate pairs in the source pool</span>
+            </article>
+            <article class="stat-card">
+              <strong class="stat-value" data-stat="primaryCount">4</strong>
+              <span data-i18n="home.statPrimary">primary strategy labels</span>
+            </article>
+            <article class="stat-card">
+              <strong class="stat-value" data-stat="secondaryCount">7</strong>
+              <span data-i18n="home.statSecondary">secondary strategy labels</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section intro-grid">
+          <div>
+            <p class="eyebrow" data-i18n="home.topicEyebrow">The topic</p>
+            <h2 data-i18n="home.topicTitle">A menu is also a translation decision</h2>
+          </div>
+          <div class="prose-large">
+            <p data-i18n="home.topicBody">
+              Chinese dish names can preserve ingredients and cooking methods, retain a
+              cultural image through transliteration, or replace an opaque name with a
+              practical English description. This project studies that choice at the level
+              of the dish name.
+            </p>
+          </div>
+        </section>
+
+        <section class="section research-section">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="home.questionsEyebrow">Research questions</p>
+            <h2 data-i18n="home.questionsTitle">Three questions guide the explorer</h2>
+          </div>
+          <div class="question-grid">
+            <article class="question-card">
+              <span class="question-number">01</span>
+              <h3 data-i18n="home.question1Title">Meaning</h3>
+              <p data-i18n="home.question1">
+                When does a translation preserve the semantic structure of the Chinese
+                dish name, and when does it become an explanation?
+              </p>
+            </article>
+            <article class="question-card">
+              <span class="question-number">02</span>
+              <h3 data-i18n="home.question2Title">Identity</h3>
+              <p data-i18n="home.question2">
+                Which names keep a Chinese identity through borrowing or transliteration,
+                and which are fully domesticated for English readers?
+              </p>
+            </article>
+            <article class="question-card">
+              <span class="question-number">03</span>
+              <h3 data-i18n="home.question3Title">Usability</h3>
+              <p data-i18n="home.question3">
+                How do translations balance recognisability, ingredients, cooking method
+                and cultural information?
+              </p>
+            </article>
+          </div>
+        </section>
+
+      </section>
+
+      <section class="route-page explorer-page" data-route="explorer" hidden>
+        <div class="page-intro">
+          <p class="eyebrow" data-i18n="explorer.eyebrow">Interactive corpus</p>
+          <h1 data-i18n="explorer.title">Explore the translation choices</h1>
+          <p class="page-lead" data-i18n="explorer.lead">
+            Search both languages, filter the corpus and use any chart to focus the
+            remaining views.
+          </p>
+        </div>
+
+        <section class="control-panel" aria-label="Corpus filters">
+          <label class="search-field">
+            <span data-i18n="controls.search">Search Chinese or English</span>
+            <span class="search-input-wrap">
+              <span class="search-glyph" aria-hidden="true">⌕</span>
+              <input
+                id="globalSearch"
+                type="search"
+                autocomplete="off"
+                placeholder="Search a dish or translation"
+                data-i18n-placeholder="controls.searchPlaceholder"
+              >
+            </span>
+          </label>
+          <label class="select-field">
+            <span data-i18n="controls.category">Category</span>
+            <select id="categoryFilter"></select>
+          </label>
+          <label class="select-field">
+            <span data-i18n="controls.secondary">Sub-strategy</span>
+            <select id="secondaryFilter"></select>
+          </label>
+          <label class="select-field">
+            <span>human_checked</span>
+            <select id="checkedFilter">
+              <option value="all" data-i18n="controls.all">All entries</option>
+              <option value="yes" data-i18n="controls.yes">Verified</option>
+              <option value="no" data-i18n="controls.no">Pending</option>
+            </select>
+          </label>
+          <button class="button button-quiet" id="resetFilters" type="button" data-i18n="controls.reset">
+            Reset filters
+          </button>
+        </section>
+
+        <div class="results-strip" aria-live="polite">
+          <p id="resultsSummary"></p>
+        </div>
+
+        <section class="visual-grid">
+          <article class="viz-panel network-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" data-i18n="charts.networkEyebrow">Relational view</p>
+                <h2 data-i18n="charts.networkTitle">Translation network</h2>
+              </div>
+              <div class="network-controls" aria-label="Network controls">
+                <label class="compact-field">
+                  <span data-i18n="charts.visibleLinks">Visible links</span>
+                  <select id="topLinksSelect">
+                    <option value="10" selected>10</option>
+                    <option value="20">20</option>
+                    <option value="30">30</option>
+                    <option value="40">40</option>
+                  </select>
+                </label>
+                <label class="switch-field">
+                  <input id="showLabelsCheckbox" type="checkbox" checked>
+                  <span data-i18n="charts.showLabels">Show labels</span>
+                </label>
+                <button
+                  class="button button-primary network-clear"
+                  id="clearSelection"
+                  type="button"
+                  data-i18n="controls.clearSelection"
+                  hidden
+                >
+                  Clear selection
+                </button>
+                <button
+                  class="back-to-all"
+                  id="networkViewAll"
+                  type="button"
+                  data-i18n="charts.viewAllMatching"
+                >
+                  View all matches
+                </button>
+              </div>
+            </div>
+            <p class="chart-question" data-i18n="charts.networkQuestion">
+              Which Chinese dish names are linked to which English renderings in the
+              current selection?
+            </p>
+            <div class="svg-wrap network-wrap">
+              <svg
+                id="networkSvg"
+                role="img"
+                aria-labelledby="networkTitle networkDesc"
+                focusable="false"
+              ></svg>
+              <p class="sr-only" id="networkDesc"></p>
+            </div>
+            <div class="figure-legend">
+              <span><i class="legend-dot source-dot"></i><span data-i18n="charts.sourceNode">Chinese source</span></span>
+              <span><i class="legend-dot target-dot"></i><span data-i18n="charts.targetNode">English target</span></span>
+              <span class="legend-note" data-i18n="charts.clickNode">Select a node to search and focus.</span>
+            </div>
+          </article>
+
+          <article class="viz-panel treemap-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" data-i18n="charts.treemapEyebrow">Distribution</p>
+                <h2 data-i18n="charts.treemapTitle">Strategy treemap</h2>
+              </div>
+              <button class="back-to-all" id="treemapBack" type="button" data-i18n="charts.backToAll" hidden>
+                ← Back to all results
+              </button>
+            </div>
+            <p class="chart-question" data-i18n="charts.treemapQuestion">
+              How are primary and secondary translation strategies distributed in the
+              current selection?
+            </p>
+            <div class="svg-wrap treemap-wrap">
+              <svg
+                id="treemapSvg"
+                role="img"
+                aria-labelledby="treemapTitle treemapDesc"
+                focusable="false"
+              ></svg>
+              <p class="sr-only" id="treemapDesc"></p>
+            </div>
+            <div class="figure-legend" id="treemapLegend"></div>
+          </article>
+
+          <article class="viz-panel kwic-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" data-i18n="charts.kwicEyebrow">Lexical context</p>
+                <h2 data-i18n="charts.kwicTitle">Bilingual KWIC</h2>
+              </div>
+              <div class="kwic-term-wrap">
+                <button
+                  class="kwic-term"
+                  id="kwicTerm"
+                  type="button"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                ></button>
+                <div class="keyword-menu" id="kwicKeywordMenu" hidden>
+                  <form class="keyword-custom-form" id="keywordCustomForm">
+                    <input
+                      id="keywordCustomInput"
+                      type="search"
+                      placeholder="Add any keyword"
+                      data-i18n-placeholder="charts.addKeywordPlaceholder"
+                      aria-label="Add a keyword"
+                    >
+                    <button class="button button-quiet" type="submit" data-i18n="charts.useKeyword">
+                      Use
+                    </button>
+                  </form>
+                  <div class="keyword-menu-controls">
+                    <div class="keyword-language-toggle" role="group" aria-label="Keyword language">
+                      <button type="button" data-keyword-language="zh">中文</button>
+                      <button type="button" data-keyword-language="en">English</button>
+                    </div>
+                    <button class="keyword-reset" id="keywordReset" type="button" data-i18n="charts.allKeywords">
+                      All terms
+                    </button>
+                  </div>
+                  <div class="keyword-options" id="keywordOptions" role="listbox"></div>
+                </div>
+              </div>
+            </div>
+            <p class="chart-question" data-i18n="charts.kwicQuestion">
+              How does the current search term occur across the Chinese dish names and
+              their English translations?
+            </p>
+            <div class="kwic-list" id="kwicList" aria-live="polite"></div>
+          </article>
+        </section>
+
+        <section class="data-section">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow" data-i18n="table.eyebrow">Evidence table</p>
+              <h2 data-i18n="table.title">Corpus records</h2>
+            </div>
+            <div class="table-actions">
+              <div class="table-mode" role="group" aria-label="Table rows">
+                <button class="is-active" type="button" data-table-mode="all" data-i18n="table.allRecords">
+                  All records
+                </button>
+                <button type="button" data-table-mode="favorites">
+                  <span data-i18n="table.favorites">Favorites</span>
+                  <span id="favoriteCount">(0)</span>
+                </button>
+                <button type="button" data-table-mode="checked">
+                  <span data-i18n="table.checkedRecords">Human checked</span>
+                  <span id="checkedCount">(0)</span>
+                </button>
+              </div>
+              <label class="table-sort-control">
+                <span data-i18n="table.sortBy">Sort by</span>
+                <select id="tableSortSelect">
+                  <option value="corpus" data-i18n="table.sortCorpus">Corpus order</option>
+                  <option value="zh" data-i18n="table.sortChinese">Chinese pinyin</option>
+                  <option value="en" data-i18n="table.sortEnglish">English A–Z</option>
+                  <option value="strategy" data-i18n="table.sortStrategy">Translation strategy</option>
+                </select>
+              </label>
+              <label class="table-search-control">
+                <span data-i18n="table.search">Search table</span>
+                <input
+                  id="tableSearch"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Search Chinese or English"
+                  data-i18n-placeholder="table.searchPlaceholder"
+                >
+              </label>
+              <span id="tableSummary" class="table-summary"></span>
+            </div>
+          </div>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="favorite-column" aria-label="Favorite">★</th>
+                  <th scope="col" data-i18n="table.chinese">Chinese</th>
+                  <th scope="col" data-i18n="table.english">English</th>
+                  <th scope="col" data-i18n="table.sourceType">Source type</th>
+                  <th scope="col" data-i18n="table.primary">Primary strategy</th>
+                  <th scope="col" data-i18n="table.secondary">Sub-strategy</th>
+                  <th scope="col" data-i18n="table.checked">human_checked</th>
+                </tr>
+              </thead>
+              <tbody id="corpusTableBody"></tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <button class="button button-quiet" id="firstPage" type="button" data-i18n="pagination.first">
+              First
+            </button>
+            <button class="button button-quiet" id="prevPage" type="button" data-i18n="table.previous">
+              Previous
+            </button>
+            <span id="pageInfo" aria-live="polite"></span>
+            <button class="button button-quiet" id="nextPage" type="button" data-i18n="table.next">
+              Next
+            </button>
+            <button class="button button-quiet" id="lastPage" type="button" data-i18n="pagination.last">
+              Last
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <section class="route-page ingredient-page" data-route="ingredient-lab" hidden>
+        <div class="page-intro ingredient-intro">
+          <div>
+            <p class="eyebrow" data-i18n="ingredient.eyebrow">Ingredient workbench</p>
+            <h1 data-i18n="ingredient.title">What can I make with these ingredients?</h1>
+            <p class="page-lead" data-i18n="ingredient.lead">
+              Choose ingredients to find related dishes in the corpus, then combine the
+              same selections into your own bilingual dish idea.
+            </p>
+          </div>
+        </div>
+
+        <section class="ingredient-explorer">
+          <aside class="ingredient-picker" aria-labelledby="ingredientPickerTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" data-i18n="ingredient.pickerEyebrow">Build a basket</p>
+                <h2 id="ingredientPickerTitle" data-i18n="ingredient.pickerTitle">
+                  Select ingredients
+                </h2>
+              </div>
+            </div>
+            <p class="picker-note" data-i18n="ingredient.pickerNote">
+              Ingredient tags are extracted from the Chinese and English names in the
+              corpus. They describe the name, not a complete recipe.
+            </p>
+            <label class="select-field ingredient-mode">
+              <span data-i18n="ingredient.matchLabel">Match rule</span>
+              <select id="ingredientMatchMode">
+                <option value="any" data-i18n="ingredient.matchAny">
+                  Uses at least one selected ingredient
+                </option>
+                <option value="all" data-i18n="ingredient.matchAll">
+                  Uses every selected ingredient
+                </option>
+              </select>
+            </label>
+            <form class="inline-keyword-form" id="customIngredientForm">
+              <label>
+                <span data-i18n="ingredient.addLabel">Add another keyword</span>
+                <input
+                  id="customIngredientInput"
+                  type="text"
+                  maxlength="30"
+                  placeholder="e.g. fresh chilli"
+                  data-i18n-placeholder="ingredient.addPlaceholder"
+                >
+              </label>
+              <button class="button button-quiet" type="submit" data-i18n="ingredient.add">
+                Add
+              </button>
+            </form>
+            <label class="ingredient-search-field">
+              <span data-i18n="ingredient.filterLabel">Find an ingredient</span>
+              <input
+                id="ingredientSearch"
+                type="search"
+                placeholder="Search ingredients"
+                data-i18n-placeholder="ingredient.filterPlaceholder"
+              >
+            </label>
+            <div class="ingredient-grid" id="ingredientGrid"></div>
+            <div class="selection-summary" id="ingredientSummary" aria-live="polite"></div>
+          </aside>
+
+          <section class="ingredient-results" aria-labelledby="ingredientResultsTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" data-i18n="ingredient.resultsEyebrow">Corpus suggestions</p>
+                <h2 id="ingredientResultsTitle" data-i18n="ingredient.resultsTitle">
+                  Related dishes
+                </h2>
+              </div>
+              <span id="ingredientResultSummary" class="table-summary"></span>
+            </div>
+            <p class="chart-question" data-i18n="ingredient.resultsQuestion">
+              Which corpus dishes contain the ingredients selected in this basket?
+            </p>
+            <div class="ingredient-result-grid" id="ingredientResults"></div>
+            <div class="pagination ingredient-pagination">
+              <button class="button button-quiet" id="ingredientFirst" type="button" data-i18n="pagination.first">First</button>
+              <button class="button button-quiet" id="ingredientPrevious" type="button" data-i18n="table.previous">Previous</button>
+              <span id="ingredientPageInfo" aria-live="polite"></span>
+              <button class="button button-quiet" id="ingredientNext" type="button" data-i18n="table.next">Next</button>
+              <button class="button button-quiet" id="ingredientLast" type="button" data-i18n="pagination.last">Last</button>
+            </div>
+          </section>
+        </section>
+
+        <section class="dish-lookup-section" aria-labelledby="dishLookupTitle">
+          <div class="dish-lookup-copy">
+            <p class="eyebrow" data-i18n="dishLookup.eyebrow">Reverse lookup</p>
+            <h2 id="dishLookupTitle" data-i18n="dishLookup.title">
+              Find ingredients from a dish name
+            </h2>
+            <p data-i18n="dishLookup.lead">
+              Search a Chinese or English dish name to see which ingredient tags are
+              recorded for it in the corpus.
+            </p>
+          </div>
+          <div class="dish-lookup-panel">
+            <label class="search-field">
+              <span data-i18n="dishLookup.search">Dish name</span>
+              <span class="search-input-wrap">
+                <span class="search-glyph" aria-hidden="true">⌕</span>
+                <input
+                  id="dishLookupSearch"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Search Chinese or English"
+                  data-i18n-placeholder="dishLookup.searchPlaceholder"
+                >
+              </span>
+            </label>
+            <p class="table-summary" id="dishLookupSummary"></p>
+            <div class="dish-lookup-results" id="dishLookupResults"></div>
+          </div>
+        </section>
+
+        <section class="dish-maker">
+          <div class="dish-maker-copy">
+            <p class="eyebrow" data-i18n="creator.eyebrow">Your own dish</p>
+            <h2 data-i18n="creator.title">Create a bilingual dish name</h2>
+            <p data-i18n="creator.lead">
+              This is your own creative entry. After you choose its primary and secondary
+              strategies, it will be added to Corpus Records as a personal addition.
+            </p>
+            <div class="creator-selection" id="creatorSelection" aria-live="polite"></div>
+            <button
+              class="creator-clear"
+              id="clearCreatorIngredients"
+              type="button"
+              data-i18n="creator.clearIngredients"
+            >
+              Clear ingredients
+            </button>
+          </div>
+
+          <form class="dish-form" id="customDishForm" autocomplete="off">
+            <label class="form-field">
+              <span data-i18n="creator.chineseName">Chinese name</span>
+              <input
+                id="customChineseName"
+                type="text"
+                maxlength="40"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+              >
+            </label>
+            <label class="form-field">
+              <span data-i18n="creator.englishName">English name</span>
+              <input
+                id="customEnglishName"
+                type="text"
+                maxlength="80"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+              >
+            </label>
+            <div class="form-field creator-ingredients-field">
+              <span id="customIngredientsLabel" data-i18n="creator.ingredients">Ingredients</span>
+              <div class="ingredient-multiselect" id="customIngredientPicker">
+                <button
+                  class="multiselect-trigger"
+                  id="customIngredientsTrigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="customIngredientsMenu"
+                  aria-labelledby="customIngredientsLabel customIngredientsSummary"
+                >
+                  <span id="customIngredientsSummary">Select ingredients</span>
+                  <span class="multiselect-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="multiselect-menu" id="customIngredientsMenu" hidden>
+                  <label class="multiselect-search">
+                    <span class="sr-only" data-i18n="creator.ingredientSearch">Search ingredients</span>
+                    <input
+                      id="customIngredientDropdownSearch"
+                      type="search"
+                      autocomplete="off"
+                      placeholder="Search ingredients"
+                      data-i18n-placeholder="creator.ingredientSearchPlaceholder"
+                    >
+                  </label>
+                  <div
+                    class="ingredient-checklist"
+                    id="customDishIngredients"
+                    role="group"
+                    aria-labelledby="customIngredientsLabel"
+                  ></div>
+                  <p
+                    class="multiselect-empty"
+                    id="customIngredientsNoResults"
+                    data-i18n="creator.ingredientSearchEmpty"
+                    hidden
+                  >
+                    No matching ingredients.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <label class="form-field">
+              <span data-i18n="codebook.primaryTitle">Primary strategy</span>
+              <select id="customPrimaryCategory"></select>
+            </label>
+            <label class="form-field">
+              <span data-i18n="codebook.secondaryTitle">Secondary strategy</span>
+              <select id="customSecondaryCategory"></select>
+            </label>
+            <div class="creator-actions">
+              <button class="button button-primary" type="submit" data-i18n="creator.save">
+                Save dish idea
+              </button>
+            </div>
+            <p class="form-status" id="customStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="custom-dish-list" id="customDishList"></div>
+        </section>
+      </section>
+
+      <section class="route-page report-page" data-route="report" hidden>
+        <div class="page-intro report-intro">
+          <div>
+            <p class="eyebrow" data-i18n="report.eyebrow">Learning report</p>
+            <h1 data-i18n="report.title">From menu names to translation choices</h1>
+            <p class="page-lead" data-i18n="report.lead">
+              This report explains how the bilingual corpus, ingredient-based reverse
+              lookup and manual corrections reveal the main translation strategies and
+              the balance between menu usability and cultural identity.
+            </p>
+          </div>
+        </div>
+
+        <section class="report-choice report-choice-static" aria-labelledby="reportChoiceTitle">
+          <div class="choice-heading">
+            <p class="eyebrow" data-i18n="report.choiceEyebrow">Research focus</p>
+            <h2 id="reportChoiceTitle" data-i18n="report.choiceTitle">
+              Research focus
+            </h2>
+          </div>
+          <div class="choice-grid">
+            <div class="choice-card is-selected">
+              <strong data-i18n="report.choiceIdentity">Identity and foreignization</strong>
+              <small data-i18n="report.choiceIdentityNote">
+                When Chinese names remain visible
+              </small>
+            </div>
+          </div>
+        </section>
+
+        <article class="report-paper" id="reportPaper"></article>
+      </section>
+
+      <section class="route-page codebook-page" data-route="codebook" hidden>
+        <div class="page-intro">
+          <p class="eyebrow" data-i18n="codebook.eyebrow">Annotation system</p>
+          <h1 data-i18n="codebook.title">Codebook: primary and secondary strategies</h1>
+          <p class="page-lead" data-i18n="codebook.lead">
+            One primary strategy records the overall translation choice. A secondary
+            strategy records the more specific pattern observed in the name.
+          </p>
+        </div>
+
+        <aside class="codebook-criteria" aria-labelledby="codebookCriteriaTitle">
+          <p class="eyebrow" data-i18n="codebook.criteriaEyebrow">Classification basis</p>
+          <h2 id="codebookCriteriaTitle" data-i18n="codebook.criteriaTitle">
+            How primary and secondary strategies are separated
+          </h2>
+          <p data-i18n="codebook.criteriaBody">
+            The primary strategy describes the dominant solution at the level of the
+            whole dish name: preserve the literal semantic structure, explain or adapt
+            the meaning, retain sound, or combine procedures. The secondary strategy
+            describes the more specific textual pattern, such as item-by-item
+            correspondence, main-component compression, cultural adaptation, a
+            transliterated token plus a semantic gloss, or a literal name followed by an
+            explanation.
+          </p>
+        </aside>
+
+        <section class="codebook-section">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="codebook.primaryEyebrow">Level 1</p>
+            <h2 data-i18n="codebook.primaryTitle">Primary strategies</h2>
+          </div>
+          <div id="primaryCodebook" class="codebook-grid"></div>
+        </section>
+
+        <section class="codebook-section">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="codebook.secondaryEyebrow">Level 2</p>
+            <h2 data-i18n="codebook.secondaryTitle">Secondary strategies</h2>
+          </div>
+          <div id="secondaryCodebook" class="secondary-list"></div>
+        </section>
+
+        <section class="method-note">
+          <h2 data-i18n="codebook.rulesTitle">Decision rules</h2>
+          <ol>
+            <li data-i18n="codebook.rule1">
+              Determine the primary strategy from the dominant way the whole name is
+              rendered, not from one isolated word.
+            </li>
+            <li data-i18n="codebook.rule4">
+              Assign the secondary strategy within the chosen primary category. Record
+              ambiguous cases explicitly and revise the definition before expanding the
+              corpus.
+            </li>
+            <li data-i18n="codebook.rule2">
+              Use literal when the main components correspond directly. Use semantic when
+              the translator explains, reorganises or adapts the meaning for the English
+              reader.
+            </li>
+            <li data-i18n="codebook.rule3">
+              Use transliteration only when sound is retained without a substantial
+              semantic gloss. Use mixed only when at least two identifiable procedures
+              appear together.
+            </li>
+          </ol>
+        </section>
+      </section>
+
+      <section class="route-page ai-page" data-route="ai-use" hidden>
+        <div class="page-intro">
+          <h1 data-i18n="ai.title">AI use declaration</h1>
+        </div>
+
+        <div class="ai-grid">
+          <article class="ai-card">
+            <span class="ai-card-number">01</span>
+            <h2 data-i18n="ai.toolsTitle">Tools used</h2>
+            <p data-i18n="ai.toolsBody">
+              DeepSeek V4.1 Flash assisted with corpus sampling, data processing, web
+              implementation and drafting.
+            </p>
+          </article>
+          <article class="ai-card">
+            <span class="ai-card-number">02</span>
+            <h2 data-i18n="ai.processTitle">What AI did</h2>
+            <p data-i18n="ai.processBody">
+              Randomly sampled the menu corpus, generated the JSON structure, drafted
+              interface text, wrote and revised the HTML/CSS/JavaScript, and supported
+              repeated testing and feature refinement.
+            </p>
+          </article>
+          <article class="ai-card">
+            <span class="ai-card-number">03</span>
+            <h2 data-i18n="ai.manualTitle">Human work</h2>
+            <p data-i18n="ai.manualBody">
+              More than 50 entries were checked against the source; the validation sample
+              contains 70 records, and 12 translations were corrected after review.
+              Examples include changing “Mushrooms with Duck Feet” to “Braised Duck Feet
+              with White Abalone Mushrooms” and “Jellied Tofu” to “Silky Tofu”. Human
+              work also included refining website functions and designing the page
+              structure.
+            </p>
+          </article>
+          <article class="ai-card">
+            <span class="ai-card-number">04</span>
+            <h2 data-i18n="ai.errorTitle">A detected AI error</h2>
+            <p data-i18n="ai.errorBody">
+              Some early dish images were unrelated to the dishes, so they were replaced
+              after review. Several generated features also conflicted with one another;
+              the interaction flow, data synchronisation and labels were checked and
+              revised. English dish names were also not consistently capitalised, so the
+              form was normalised.
+            </p>
+          </article>
+        </div>
+
+        <section class="prompt-section">
+          <h2 data-i18n="ai.promptsTitle">Useful prompts</h2>
+          <div class="prompt-grid">
+            <blockquote>
+              <p data-i18n="ai.prompt1">
+                Classify each Chinese dish name into literal, semantic, transliteration
+                or mixed translation. Show the evidence for each decision and flag
+                boundary cases.
+              </p>
+            </blockquote>
+            <blockquote>
+              <p data-i18n="ai.prompt2">
+                Build three linked interactive visualizations from the JSON. Keep the
+                filtered table consistent with every chart and store the complete state
+                in the URL.
+              </p>
+            </blockquote>
+          </div>
+        </section>
+
+        <section class="credits-section">
+          <h2 data-i18n="ai.creditsTitle">Data and image credits</h2>
+          <p data-i18n="ai.dataCredit">
+            Corpus source: pythonik/Menu-Translation-Automation on GitHub.
+          </p>
+          <p data-i18n="ai.imageSourcesNote">
+            The gallery contains the credited Mapo Tofu and Kung Pao Chicken cover
+            photographs. Visitors may add their own credited images; each uploader is
+            responsible for the final licence and attribution.
+          </p>
+          <ul class="credit-list">
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg"
+                target="_blank"
+                rel="noreferrer"
+              >Mapo Tofu</a>
+              <span> · Sichuanfoodlover · CC BY-SA 4.0</span>
+            </li>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Liqiaoshun_Restaurant_(20220310175424).jpg"
+                target="_blank"
+                rel="noreferrer"
+              >Kung Pao Chicken</a>
+              <span> · N509FZ · CC BY-SA 4.0</span>
+            </li>
+          </ul>
+        </section>
+      </section>
+    </main>
+
+    <div
+      class="gallery-modal"
+      id="galleryModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="galleryTitle"
+      hidden
+    >
+      <div class="gallery-dialog">
+        <header class="gallery-header">
+          <div>
+            <p class="eyebrow" data-i18n="gallery.eyebrow">Visual corpus atlas</p>
+            <h2 id="galleryTitle" data-i18n="gallery.title">Dish gallery</h2>
+            <p id="gallerySummary"></p>
+            <p class="gallery-guidance" data-i18n="gallery.guidance">
+              This album contains selected images only. Add your own image and credit
+              for any dish in the corpus.
+            </p>
+          </div>
+          <button class="gallery-close" id="galleryClose" type="button" aria-label="Close gallery">
+            <span aria-hidden="true">×</span>
+          </button>
+        </header>
+        <div class="gallery-toolbar">
+          <label class="search-field gallery-search">
+            <span data-i18n="gallery.search">Find a dish</span>
+            <input
+              id="gallerySearch"
+              type="search"
+              autocomplete="off"
+              placeholder="Search Chinese or English"
+              data-i18n-placeholder="gallery.searchPlaceholder"
+            >
+          </label>
+          <button class="button button-primary" id="galleryAddImage" type="button" data-i18n="gallery.addImage">
+            Add image
+          </button>
+        </div>
+        <section class="gallery-upload-panel" id="galleryUploadPanel" hidden>
+          <form id="galleryUploadForm">
+            <div class="gallery-upload-heading">
+              <h3 data-i18n="gallery.uploadTitle">Add a dish image</h3>
+              <button class="gallery-close compact-close" id="galleryUploadClose" type="button" aria-label="Close">
+                <span aria-hidden="true">×</span>
+              </button>
+            </div>
+            <div class="gallery-upload-grid">
+              <label class="form-field">
+                <span data-i18n="gallery.dish">Dish</span>
+                <select id="galleryDishSelect" required></select>
+              </label>
+              <label class="form-field">
+                <span data-i18n="gallery.imageFile">Image file</span>
+                <input id="galleryImageFile" type="file" accept="image/jpeg,image/png,image/webp" required>
+              </label>
+              <label class="form-field">
+                <span data-i18n="gallery.credit">Credit / rights holder</span>
+                <input id="galleryCreditInput" type="text" maxlength="120" required>
+              </label>
+              <label class="form-field">
+                <span data-i18n="gallery.sourceUrl">Source URL (optional)</span>
+                <input id="gallerySourceInput" type="url" maxlength="300">
+              </label>
+            </div>
+            <div class="creator-actions">
+              <button class="button button-primary" type="submit" data-i18n="gallery.saveImage">
+                Save image
+              </button>
+            </div>
+            <p class="form-status" id="galleryUploadStatus" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <div class="gallery-pagination">
+          <button class="button button-quiet" id="galleryPrevious" type="button" data-i18n="gallery.previous">
+            Previous
+          </button>
+          <span id="galleryPageInfo" aria-live="polite"></span>
+          <button class="button button-quiet" id="galleryNext" type="button" data-i18n="gallery.next">
+            Next
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="auth-modal"
+      id="authModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="authTitle"
+      hidden
+    >
+      <div class="auth-dialog">
+        <header class="auth-header">
+          <div>
+            <p class="eyebrow" data-i18n="auth.eyebrow">Your dishes</p>
+            <h2 id="authTitle" data-i18n="auth.title">Local account</h2>
+          </div>
+          <button class="gallery-close" id="authClose" type="button" aria-label="Close account dialog">
+            <span aria-hidden="true">×</span>
+          </button>
+        </header>
+        <p class="auth-note" data-i18n="auth.localNote">
+          This static site stores accounts and saved dishes only in this browser.
+          It is a course-project demo, not cloud authentication.
+        </p>
+        <form class="auth-form" id="authForm">
+          <label class="form-field">
+            <span data-i18n="auth.account">Account</span>
+            <input id="authEmail" type="text" autocomplete="username" required>
+          </label>
+          <label class="form-field">
+            <span data-i18n="auth.password">Password (8+ characters)</span>
+            <input
+              id="authPassword"
+              type="password"
+              minlength="8"
+              autocomplete="current-password"
+              required
+            >
+          </label>
+          <label class="form-field">
+            <span data-i18n="auth.confirmPassword">Enter password again</span>
+            <input
+              id="authPasswordConfirm"
+              type="password"
+              minlength="8"
+              autocomplete="new-password"
+              required
+            >
+          </label>
+          <div class="creator-actions">
+            <button class="button button-primary" id="authLoginButton" type="button" data-i18n="auth.login">
+              Log in
+            </button>
+            <button class="button button-secondary" id="authRegisterButton" type="button" data-i18n="auth.register">
+              Create account
+            </button>
+          </div>
+          <p class="form-status" id="authStatus" role="status" aria-live="polite"></p>
+        </form>
+        <div class="auth-account" id="authAccount" hidden>
+          <p id="authAccountText"></p>
+          <button class="button button-quiet" id="authLogoutButton" type="button" data-i18n="auth.logout">
+            Log out
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="auth-modal codebook-example-modal"
+      id="codebookExampleModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="codebookExamplesTitle"
+      hidden
+    >
+      <div class="auth-dialog codebook-example-dialog">
+        <header class="auth-header">
+          <div>
+            <p class="eyebrow" data-i18n="codebook.example">Corpus example</p>
+            <h2 id="codebookExamplesTitle" data-i18n="codebook.examplesTitle">
+              All corpus examples
+            </h2>
+            <p class="codebook-example-subtitle" id="codebookExamplesSubtitle"></p>
+          </div>
+          <button
+            class="gallery-close"
+            id="codebookExamplesClose"
+            type="button"
+            aria-label="Close examples"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </header>
+        <div class="codebook-example-list" id="codebookExampleList"></div>
+      </div>
+    </div>
+
+    <div
+      class="auth-modal network-records-modal"
+      id="networkRecordsModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="networkRecordsTitle"
+      hidden
+    >
+      <div class="auth-dialog network-records-dialog">
+        <header class="auth-header">
+          <div>
+            <p class="eyebrow" data-i18n="charts.networkEyebrow">Relational view</p>
+            <h2 id="networkRecordsTitle" data-i18n="charts.allMatchingTitle">
+              All matching records
+            </h2>
+            <p class="codebook-example-subtitle" id="networkRecordsSummary"></p>
+          </div>
+          <button
+            class="gallery-close"
+            id="networkRecordsClose"
+            type="button"
+            aria-label="Close matching records"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </header>
+        <div class="network-records-list" id="networkRecordsList"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p>
+        <span data-i18n="footer.source">Source data</span>:
+        <a
+          href="https://github.com/pythonik/Menu-Translation-Automation"
+          target="_blank"
+          rel="noreferrer"
+        >pythonik/Menu-Translation-Automation</a>
+      </p>
+    </footer>
+
+    <script src="assets/vendor/opencc.js"></script>
+    <script type="module" src="assets/js/app.js?v=20261130-12"></script>
+  </body>
+</html>

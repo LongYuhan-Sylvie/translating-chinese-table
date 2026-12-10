@@ -1,0 +1,67 @@
+{
+  "九转大肠": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Braised_Intestines_in_Brown_Sauce.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Jiuzhuan_dachang"
+  },
+  "大煮干丝": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Braised_Shredded_Chicken_with_Ham_and_Dried_Tofu_2011-04.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Dazhu_gansi"
+  },
+  "北京烤鸭": {
+    "url": "assets/images/peking-duck-web.jpg",
+    "credit": "Peachyeung316 · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_dish_of_Peking_Duck_from_Fu_Dong_Kwok_Restaurant_in_Sha_Tin.jpg"
+  },
+  "西湖醋鱼": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish_on_a_plate_in_a_restaurant_in_Hangzhou,_China_-_December_2011.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/West_Lake_fish_in_vinegar_gravy"
+  },
+  "佛跳墙": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddha_soup_boul.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Buddha_Jumps_Over_the_Wall"
+  },
+  "白灼虾": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canto_white_boiled_shrimp.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/White_boiled_shrimp"
+  },
+  "海南鸡饭": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hainanese_Chicken_Rice.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Hainanese_chicken_rice"
+  },
+  "蛋挞": {
+    "url": "assets/images/egg-tart-web.jpg",
+    "credit": "Cho Yues Chrit OJ · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Road_hot_Egg_tarts_bakery_June_2016_DSC.jpg"
+  },
+  "涮羊肉": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Instant-boiled_mutton_hot_pot_at_Yangfang_Shengli_(20200111153612).jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Instant-boiled_mutton"
+  },
+  "鱼香肉丝": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish_flavoured_sliced_pork_from_Melbourne.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Yuxiangrousi"
+  },
+  "糯米饭": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapssal_(glutinous_rice).jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Glutinous_rice"
+  },
+  "臭豆腐": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stinkender_Tofu_1.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Stinky_tofu"
+  },
+  "火锅": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hot_Pot.jpg?width=600",
+    "credit": "Wikimedia Commons via DBpedia",
+    "source": "https://dbpedia.org/resource/Hot_pot"
+  }
+}

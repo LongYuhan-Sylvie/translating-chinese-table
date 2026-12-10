@@ -1,0 +1,13 @@
+{
+  "source_rows": 2922,
+  "eligible_food_rows": 2469,
+  "beverage_rows_excluded": 453,
+  "final_rows": 550,
+  "counts": {
+    "直译": 301,
+    "多种方式结合": 65,
+    "意译": 184
+  },
+  "random_seed": 20261129,
+  "retrieved_at": "2026-11-29"
+}
